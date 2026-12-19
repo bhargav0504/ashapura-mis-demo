@@ -1,8 +1,0 @@
-﻿at,ref,type,from,to,qty_l,note
-2026-12-19 09:13,LD-261219-0001,vehicle_load,storage:TANK1,vehicle:V01,10000.00,
-2026-12-19 09:13,DL-261219-0001,delivery,vehicle:V01,customer:C-A,2000.00,
-2026-12-19 09:13,AR-261219-0001,atm_refill,vehicle:V01,atm:ATM01,3000.00,
-2026-12-19 09:13,DL-261219-0002,delivery,vehicle:V01,customer:C-B,2000.00,
-2026-12-19 09:13,RN-261219-0001,return_submitted,vehicle:V01,transit,3000.00,
-2026-12-19 09:13,LD-261219-0003,vehicle_load,storage:TANK1,vehicle:V01,6000.00,
-2026-12-19 09:13,DL-261219-0005,delivery,vehicle:V01,customer:C-A,1500.00,

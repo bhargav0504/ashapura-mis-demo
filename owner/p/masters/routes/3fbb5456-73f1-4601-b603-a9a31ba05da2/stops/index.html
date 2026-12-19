@@ -1,0 +1,99 @@
+<form data-post="/api/routes/3fbb5456-73f1-4601-b603-a9a31ba05da2/stops" data-build="stops" data-ok="Saved as a new route version" class="contents">
+  <div class="dlg-b">
+    <div class="notice notice-bad" data-error role="alert" hidden></div>
+
+    <p class="text-sm text-muted" data-stops-empty hidden>No stops yet.</p>
+    <ol class="space-y-2" data-stops-list>
+      <li class="grid grid-cols-[2rem_1fr] gap-2 rounded-lg border border-line p-2 md:grid-cols-[2rem_8rem_1fr_7rem_6rem_1fr_auto]" data-stop>
+  <span class="grid h-10 place-items-center font-bold text-muted" data-n>1</span>
+  <select class="input" aria-label="Stop type" data-k="stop_type"><option value="customer" selected>Customer</option><option value="atm">Water ATM</option><option value="plant">Plant</option></select>
+  <span class="contents">
+    <select class="input" aria-label="Customer" data-k="customer_id" data-for-type="customer"><option value="">Choose…</option><option value="c96708f8-0f56-48a8-b51f-2d9e2f6b7846">C-A · Customer A (demo)</option><option value="63e94ba2-0300-4e72-8dcb-5a6679853ce8">C-B · Customer B (demo)</option><option value="d530b723-fc21-4da2-bc13-888d51393125">C-C · Customer C (demo)</option><option value="d51052ba-114c-4ce0-b8d3-8f69d2e99f29" selected>C-D · Customer D (demo)</option><option value="b4548b6b-ab99-4e9a-a4b5-6bd577410a05">C-E · Customer E (demo)</option><option value="6872bdb2-f554-4483-9cbe-75dd54c5a997">C-F · Customer F (demo)</option></select>
+    <select class="input" aria-label="Water ATM" data-k="atm_id" data-for-type="atm" hidden><option value="">Choose…</option><option value="602874be-9fcc-42f8-a5ee-17b851d3a2f9">ATM01 · Water ATM 01</option><option value="2069509c-3525-4e22-9be1-f39f58a899e5">ATM02 · Water ATM 02</option><option value="832c25e0-f76d-4f72-881e-15833a12db8f">ATM03 · Water ATM 03</option></select>
+    <select class="input" aria-label="Plant" data-k="plant_id" data-for-type="plant" hidden><option value="">Choose…</option><option value="d261d0d4-5d1a-4dee-b180-d5369840627d">PLANT1 · Main Plant (demo)</option></select>
+  </span>
+  <input class="input num" aria-label="Planned litres" placeholder="Litres" inputmode="numeric" data-k="planned_qty_l" value="2000">
+  <input class="input" type="time" aria-label="Expected time" data-k="expected_time" value="">
+  <input class="input" aria-label="Notes" placeholder="Notes" maxlength="200" data-k="notes" value="">
+  <span class="flex gap-1">
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move up" data-stop-act="up"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-up"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move down" data-stop-act="down"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-down"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Remove stop" data-stop-act="remove"><svg class="h-4 w-4 text-error" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#trash-2"></use></svg></button>
+  </span>
+</li>
+<li class="grid grid-cols-[2rem_1fr] gap-2 rounded-lg border border-line p-2 md:grid-cols-[2rem_8rem_1fr_7rem_6rem_1fr_auto]" data-stop>
+  <span class="grid h-10 place-items-center font-bold text-muted" data-n>2</span>
+  <select class="input" aria-label="Stop type" data-k="stop_type"><option value="customer">Customer</option><option value="atm" selected>Water ATM</option><option value="plant">Plant</option></select>
+  <span class="contents">
+    <select class="input" aria-label="Customer" data-k="customer_id" data-for-type="customer" hidden><option value="">Choose…</option><option value="c96708f8-0f56-48a8-b51f-2d9e2f6b7846">C-A · Customer A (demo)</option><option value="63e94ba2-0300-4e72-8dcb-5a6679853ce8">C-B · Customer B (demo)</option><option value="d530b723-fc21-4da2-bc13-888d51393125">C-C · Customer C (demo)</option><option value="d51052ba-114c-4ce0-b8d3-8f69d2e99f29">C-D · Customer D (demo)</option><option value="b4548b6b-ab99-4e9a-a4b5-6bd577410a05">C-E · Customer E (demo)</option><option value="6872bdb2-f554-4483-9cbe-75dd54c5a997">C-F · Customer F (demo)</option></select>
+    <select class="input" aria-label="Water ATM" data-k="atm_id" data-for-type="atm"><option value="">Choose…</option><option value="602874be-9fcc-42f8-a5ee-17b851d3a2f9">ATM01 · Water ATM 01</option><option value="2069509c-3525-4e22-9be1-f39f58a899e5">ATM02 · Water ATM 02</option><option value="832c25e0-f76d-4f72-881e-15833a12db8f" selected>ATM03 · Water ATM 03</option></select>
+    <select class="input" aria-label="Plant" data-k="plant_id" data-for-type="plant" hidden><option value="">Choose…</option><option value="d261d0d4-5d1a-4dee-b180-d5369840627d">PLANT1 · Main Plant (demo)</option></select>
+  </span>
+  <input class="input num" aria-label="Planned litres" placeholder="Litres" inputmode="numeric" data-k="planned_qty_l" value="3000">
+  <input class="input" type="time" aria-label="Expected time" data-k="expected_time" value="">
+  <input class="input" aria-label="Notes" placeholder="Notes" maxlength="200" data-k="notes" value="">
+  <span class="flex gap-1">
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move up" data-stop-act="up"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-up"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move down" data-stop-act="down"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-down"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Remove stop" data-stop-act="remove"><svg class="h-4 w-4 text-error" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#trash-2"></use></svg></button>
+  </span>
+</li>
+<li class="grid grid-cols-[2rem_1fr] gap-2 rounded-lg border border-line p-2 md:grid-cols-[2rem_8rem_1fr_7rem_6rem_1fr_auto]" data-stop>
+  <span class="grid h-10 place-items-center font-bold text-muted" data-n>3</span>
+  <select class="input" aria-label="Stop type" data-k="stop_type"><option value="customer" selected>Customer</option><option value="atm">Water ATM</option><option value="plant">Plant</option></select>
+  <span class="contents">
+    <select class="input" aria-label="Customer" data-k="customer_id" data-for-type="customer"><option value="">Choose…</option><option value="c96708f8-0f56-48a8-b51f-2d9e2f6b7846">C-A · Customer A (demo)</option><option value="63e94ba2-0300-4e72-8dcb-5a6679853ce8">C-B · Customer B (demo)</option><option value="d530b723-fc21-4da2-bc13-888d51393125">C-C · Customer C (demo)</option><option value="d51052ba-114c-4ce0-b8d3-8f69d2e99f29">C-D · Customer D (demo)</option><option value="b4548b6b-ab99-4e9a-a4b5-6bd577410a05" selected>C-E · Customer E (demo)</option><option value="6872bdb2-f554-4483-9cbe-75dd54c5a997">C-F · Customer F (demo)</option></select>
+    <select class="input" aria-label="Water ATM" data-k="atm_id" data-for-type="atm" hidden><option value="">Choose…</option><option value="602874be-9fcc-42f8-a5ee-17b851d3a2f9">ATM01 · Water ATM 01</option><option value="2069509c-3525-4e22-9be1-f39f58a899e5">ATM02 · Water ATM 02</option><option value="832c25e0-f76d-4f72-881e-15833a12db8f">ATM03 · Water ATM 03</option></select>
+    <select class="input" aria-label="Plant" data-k="plant_id" data-for-type="plant" hidden><option value="">Choose…</option><option value="d261d0d4-5d1a-4dee-b180-d5369840627d">PLANT1 · Main Plant (demo)</option></select>
+  </span>
+  <input class="input num" aria-label="Planned litres" placeholder="Litres" inputmode="numeric" data-k="planned_qty_l" value="1000">
+  <input class="input" type="time" aria-label="Expected time" data-k="expected_time" value="">
+  <input class="input" aria-label="Notes" placeholder="Notes" maxlength="200" data-k="notes" value="">
+  <span class="flex gap-1">
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move up" data-stop-act="up"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-up"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move down" data-stop-act="down"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-down"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Remove stop" data-stop-act="remove"><svg class="h-4 w-4 text-error" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#trash-2"></use></svg></button>
+  </span>
+</li>
+<li class="grid grid-cols-[2rem_1fr] gap-2 rounded-lg border border-line p-2 md:grid-cols-[2rem_8rem_1fr_7rem_6rem_1fr_auto]" data-stop>
+  <span class="grid h-10 place-items-center font-bold text-muted" data-n>4</span>
+  <select class="input" aria-label="Stop type" data-k="stop_type"><option value="customer" selected>Customer</option><option value="atm">Water ATM</option><option value="plant">Plant</option></select>
+  <span class="contents">
+    <select class="input" aria-label="Customer" data-k="customer_id" data-for-type="customer"><option value="">Choose…</option><option value="c96708f8-0f56-48a8-b51f-2d9e2f6b7846">C-A · Customer A (demo)</option><option value="63e94ba2-0300-4e72-8dcb-5a6679853ce8">C-B · Customer B (demo)</option><option value="d530b723-fc21-4da2-bc13-888d51393125">C-C · Customer C (demo)</option><option value="d51052ba-114c-4ce0-b8d3-8f69d2e99f29">C-D · Customer D (demo)</option><option value="b4548b6b-ab99-4e9a-a4b5-6bd577410a05">C-E · Customer E (demo)</option><option value="6872bdb2-f554-4483-9cbe-75dd54c5a997" selected>C-F · Customer F (demo)</option></select>
+    <select class="input" aria-label="Water ATM" data-k="atm_id" data-for-type="atm" hidden><option value="">Choose…</option><option value="602874be-9fcc-42f8-a5ee-17b851d3a2f9">ATM01 · Water ATM 01</option><option value="2069509c-3525-4e22-9be1-f39f58a899e5">ATM02 · Water ATM 02</option><option value="832c25e0-f76d-4f72-881e-15833a12db8f">ATM03 · Water ATM 03</option></select>
+    <select class="input" aria-label="Plant" data-k="plant_id" data-for-type="plant" hidden><option value="">Choose…</option><option value="d261d0d4-5d1a-4dee-b180-d5369840627d">PLANT1 · Main Plant (demo)</option></select>
+  </span>
+  <input class="input num" aria-label="Planned litres" placeholder="Litres" inputmode="numeric" data-k="planned_qty_l" value="1500">
+  <input class="input" type="time" aria-label="Expected time" data-k="expected_time" value="">
+  <input class="input" aria-label="Notes" placeholder="Notes" maxlength="200" data-k="notes" value="">
+  <span class="flex gap-1">
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move up" data-stop-act="up"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-up"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move down" data-stop-act="down"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-down"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Remove stop" data-stop-act="remove"><svg class="h-4 w-4 text-error" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#trash-2"></use></svg></button>
+  </span>
+</li>
+
+    </ol>
+    <template data-stop-template><li class="grid grid-cols-[2rem_1fr] gap-2 rounded-lg border border-line p-2 md:grid-cols-[2rem_8rem_1fr_7rem_6rem_1fr_auto]" data-stop>
+  <span class="grid h-10 place-items-center font-bold text-muted" data-n></span>
+  <select class="input" aria-label="Stop type" data-k="stop_type"><option value="customer" selected>Customer</option><option value="atm">Water ATM</option><option value="plant">Plant</option></select>
+  <span class="contents">
+    <select class="input" aria-label="Customer" data-k="customer_id" data-for-type="customer"><option value="">Choose…</option><option value="c96708f8-0f56-48a8-b51f-2d9e2f6b7846">C-A · Customer A (demo)</option><option value="63e94ba2-0300-4e72-8dcb-5a6679853ce8">C-B · Customer B (demo)</option><option value="d530b723-fc21-4da2-bc13-888d51393125">C-C · Customer C (demo)</option><option value="d51052ba-114c-4ce0-b8d3-8f69d2e99f29">C-D · Customer D (demo)</option><option value="b4548b6b-ab99-4e9a-a4b5-6bd577410a05">C-E · Customer E (demo)</option><option value="6872bdb2-f554-4483-9cbe-75dd54c5a997">C-F · Customer F (demo)</option></select>
+    <select class="input" aria-label="Water ATM" data-k="atm_id" data-for-type="atm" hidden><option value="">Choose…</option><option value="602874be-9fcc-42f8-a5ee-17b851d3a2f9">ATM01 · Water ATM 01</option><option value="2069509c-3525-4e22-9be1-f39f58a899e5">ATM02 · Water ATM 02</option><option value="832c25e0-f76d-4f72-881e-15833a12db8f">ATM03 · Water ATM 03</option></select>
+    <select class="input" aria-label="Plant" data-k="plant_id" data-for-type="plant" hidden><option value="">Choose…</option><option value="d261d0d4-5d1a-4dee-b180-d5369840627d">PLANT1 · Main Plant (demo)</option></select>
+  </span>
+  <input class="input num" aria-label="Planned litres" placeholder="Litres" inputmode="numeric" data-k="planned_qty_l" value="">
+  <input class="input" type="time" aria-label="Expected time" data-k="expected_time" value="">
+  <input class="input" aria-label="Notes" placeholder="Notes" maxlength="200" data-k="notes" value="">
+  <span class="flex gap-1">
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move up" data-stop-act="up"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-up"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Move down" data-stop-act="down"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-down"></use></svg></button>
+    <button type="button" class="btn btn-ghost btn-sm" aria-label="Remove stop" data-stop-act="remove"><svg class="h-4 w-4 text-error" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#trash-2"></use></svg></button>
+  </span>
+</li>
+</template>
+    <button type="button" class="btn btn-secondary btn-sm mt-2" data-stop-act="add"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#plus"></use></svg>Add stop</button>
+    <p class="pt-3 text-xs text-muted">Versions: v1 (19 dec, 2:53 pm). Trips keep the version they were planned with.</p>
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Close</button><button class="btn btn-primary">Save new version</button></div>
+</form>

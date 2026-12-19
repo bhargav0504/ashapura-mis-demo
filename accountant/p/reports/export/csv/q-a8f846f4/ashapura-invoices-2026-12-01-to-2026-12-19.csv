@@ -1,0 +1,3 @@
+﻿date,number,doc_type,status,buyer,buyer_gstin,place_of_supply,taxable_rs,cgst_rs,sgst_rs,igst_rs,round_off_rs,invoice_total_rs
+2026-12-19,INV/26-27/0001,Tax invoice (GST),issued,Customer D (demo),,24,1000.00,25.00,25.00,0.00,0.00,1050.00
+2026-12-19,INV/26-27/0002,Tax invoice (GST),issued,Demo walk-in buyer,,24,480.00,43.20,43.20,0.00,-0.40,566.00

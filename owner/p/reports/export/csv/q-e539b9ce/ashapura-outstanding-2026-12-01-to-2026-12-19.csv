@@ -1,7 +1,7 @@
 ﻿code,name,route,credit_limit_rs,credit_allowed,outstanding_rs,age_0_30_rs,age_31_60_rs,age_61_90_rs,age_over_90_rs,oldest_unpaid_days,last_payment_at
-C-A,Customer A (demo),Route A (demo),5000.00,Yes,1000.00,1000.00,0.00,0.00,0.00,0,2026-12-19 09:13
-C-D,Customer D (demo),Route B (demo),3000.00,Yes,1000.00,1000.00,0.00,0.00,0.00,0,
+C-D,Customer D (demo),Route B (demo),3000.00,Yes,1050.00,1050.00,0.00,0.00,0.00,0,
+C-A,Customer A (demo),Route A (demo),5000.00,Yes,1000.00,1000.00,0.00,0.00,0.00,0,2026-12-19 14:53
 C-C,Customer C (demo),Route A (demo),0.00,No,0.00,0.00,0.00,0.00,0.00,,
 C-F,Customer F (demo),Route B (demo),1000.00,Yes,0.00,0.00,0.00,0.00,0.00,,
-C-B,Customer B (demo),Route A (demo),2000.00,Yes,0.00,0.00,0.00,0.00,0.00,,2026-12-19 09:13
-C-E,Customer E (demo),Route B (demo),0.00,No,0.00,0.00,0.00,0.00,0.00,,2026-12-19 09:13
+C-B,Customer B (demo),Route A (demo),2000.00,Yes,0.00,0.00,0.00,0.00,0.00,,2026-12-19 14:53
+C-E,Customer E (demo),Route B (demo),0.00,No,0.00,0.00,0.00,0.00,0.00,,2026-12-19 14:53

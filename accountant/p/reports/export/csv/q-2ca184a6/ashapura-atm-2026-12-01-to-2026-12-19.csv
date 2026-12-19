@@ -1,4 +1,0 @@
-﻿code,name,refills,water_l,collections,collected_rs,last_refill_at,last_collection_at,status
-ATM01,Water ATM 01,1,3000.00,1,2000.00,2026-12-19 09:13,2026-12-19 09:13,operational
-ATM02,Water ATM 02,0,0.00,0,0.00,,,operational
-ATM03,Water ATM 03,1,2000.00,1,1500.00,2026-12-19 09:13,2026-12-19 09:13,operational

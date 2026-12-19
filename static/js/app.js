@@ -176,7 +176,8 @@
       if (dlg && !("keepOpen" in form.dataset)) dlg.close();
       if (!("noReset" in form.dataset)) form.reset();
       form.dispatchEvent(new CustomEvent("ams:done", { detail: r, bubbles: true }));
-      if (form.dataset.redirect) location.href = form.dataset.redirect;
+      // data-redirect="/billing/{invoice_id}": {key} is taken from the command's result
+      if (form.dataset.redirect) location.href = form.dataset.redirect.replace(/\{(\w+)\}/g, (_, k) => encodeURIComponent(r && r[k] != null ? r[k] : ""));
       else if ("reload" in form.dataset) location.reload();
       else if (!("norefresh" in form.dataset)) refresh();
     } catch (e) {
@@ -283,6 +284,12 @@
       const d = document.getElementById(opener.dataset.open);
       if (d) {
         $$("form", d).forEach((f) => { if (!("noReset" in f.dataset)) f.reset(); delete f.dataset.idem; showError(f, ""); });
+        // data-options='[{"id":..,"label":..}]': the choices for the dialog's <select data-options-target>
+        if (opener.dataset.options) {
+          let opts = [];
+          try { opts = JSON.parse(opener.dataset.options); } catch (e) { /* ignore bad data */ }
+          $$("select[data-options-target]", d).forEach((sel) => sel.replaceChildren(...opts.map((o) => new Option(String(o.label), String(o.id)))));
+        }
         if (opener.dataset.fill) { try { fill(d, JSON.parse(opener.dataset.fill)); } catch (e) { /* ignore bad data */ } }
         d.dispatchEvent(new CustomEvent("ams:open", { detail: opener.dataset.fill ? JSON.parse(opener.dataset.fill) : {} }));
         if (opener.dataset.load) loadInto(d, opener.dataset.load);
