@@ -32,6 +32,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -70,9 +71,10 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Plant &amp; Loading</h1><p class="page-s">Stock at each storage location, water issued to vehicles, and handovers received</p></div>
   <div class="no-print flex flex-wrap gap-2">
-    <form method="get"><label class="sr-only" for="p-date">Date</label><input id="p-date" class="input w-auto" type="date" name="date" value="2026-12-18" max="2026-12-18" data-autosubmit></form>
+    <form method="get"><label class="sr-only" for="p-date">Date</label><input id="p-date" class="input w-auto" type="date" name="date" value="2026-12-19" max="2026-12-19" data-autosubmit></form>
     
   </div></div>
 <div id="page" hx-get="/ashapura-mis-demo/dispatcher/p/plant/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
@@ -138,7 +140,7 @@
 
 <section class="card mb-5"><header class="card-h"><h2 class="card-t">Water requests from vehicles</h2></header><div class="card-b"><ul class="divide-y divide-line">
   <li class="flex flex-wrap items-center justify-between gap-2 py-2">
-    <div><span class="font-semibold">V01</span> asks for <span class="num font-semibold">6,000 L</span> <span class="text-sm text-muted">· just now · Planned load for TR-261218-0003</span></div>
+    <div><span class="font-semibold">V01</span> asks for <span class="num font-semibold">6,000 L</span> <span class="text-sm text-muted">· just now · Planned load for TR-261219-0003</span></div>
     
   </li>
 </ul></div></section>
@@ -149,7 +151,10 @@
     <div class="rounded-xl border border-line p-3">
       <div class="flex items-start justify-between gap-2"><div><div class="font-semibold">V01 · XX-00-DEMO-01</div><div class="text-sm text-muted">Demo Driver One · Route A (demo) · Trip 2</div></div><span class="badge badge-good">Active</span></div>
       <div class="mt-2 text-sm">In tank <span class="num font-semibold">4,500 L</span> / 10,000 L</div>
-      <ul class="mt-1 space-y-0.5 text-xs text-muted"><li>LD-261218-0003 · 6,000 L · 01:21 pm · <span class="badge badge-good">Accepted</span></li></ul>
+      <ul class="mt-1 space-y-0.5 text-xs text-muted"><li>LD-261219-0003 · 6,000 L · 09:13 am · <span class="badge badge-good">Accepted</span></li></ul>
+      
+      <div class="mt-2 text-sm">Cash in vehicle <span class="num font-semibold">Rs. 1,000</span></div>
+      
       
     </div>
   </div>
@@ -188,6 +193,7 @@
   </div>
   <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-success">Confirm received</button></div>
 </form></dialog>
+
 <dialog id="dlg-recv-cash" class="dlg"><form data-cmd="receive_handover_cash" data-ok="Cash received" class="contents">
   <div class="dlg-h"><h2 class="dlg-t">Receive cash · <span data-text="_ref"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
@@ -201,6 +207,8 @@
   </div>
   <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-success">Confirm received</button></div>
 </form></dialog>
+
+
 
 <dialog id="dlg-reauth" class="dlg" aria-labelledby="dlg-reauth-t">
   <form data-reauth class="contents">

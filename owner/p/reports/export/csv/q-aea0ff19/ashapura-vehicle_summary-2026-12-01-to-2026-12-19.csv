@@ -1,0 +1,2 @@
+﻿date,trip,vehicle,driver,route,status,issued_l,delivered_customers_l,delivered_atms_l,returned_l,water_loss_l,deliveries,sales_rs,customer_cash_rs,customer_digital_rs,atm_cash_rs,atm_digital_rs,credit_recovered_rs,credit_given_rs,handed_over_rs,stops_total,stops_done,stops_skipped
+2026-12-19,TR-261219-0002,V02,Demo Driver Two,Route B (demo),closed,8000.00,4000.00,2000.00,2000.00,0.00,2,4000.00,3000.00,0.00,1500.00,0.00,0.00,1000.00,4500.00,4,3,1

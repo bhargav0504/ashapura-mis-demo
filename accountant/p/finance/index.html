@@ -32,6 +32,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/accountant/p/reports/daily/" class="nav-link" title="Daily Summary"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#layers"></use></svg><span class="truncate" data-hide-collapsed>Daily Summary</span></a></li><li><a href="/ashapura-mis-demo/accountant/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -70,9 +71,10 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Collections &amp; Credit</h1><p class="page-s">Customer balances come only from sales and receipts. They cannot be edited directly.</p></div>
   <div class="no-print flex flex-wrap gap-2">
-    <button type="button" class="btn btn-primary" data-open="dlg-collect" data-fill='{"plant_id":"f2b48a6f-241d-402e-9e5a-7c7738f9ea36","payments.0.method":"cash"}'><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>Record office collection</button>
+    <button type="button" class="btn btn-primary" data-open="dlg-collect" data-fill='{"plant_id":"51ac5e79-d76e-4ba4-b72e-58aafd41555d","payments.0.method":"cash"}'><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>Record office collection</button>
     
   </div></div>
 <div id="page" hx-get="/ashapura-mis-demo/accountant/p/finance/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
@@ -89,42 +91,43 @@
 </div>
 <nav class="tabs mb-4 no-print" aria-label="Finance views">
   <a class="tab" href="?tab=credit" aria-selected="true">Customer balances</a>
+  <a class="tab" href="?tab=cash" >Cash desk</a>
   <a class="tab" href="?tab=trial" >Trial balance</a>
 </nav>
 
   <div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching customers.">
     <thead><tr><th>ID</th><th>Customer</th><th>Route</th><th class="r">Outstanding</th><th class="r">Limit</th><th class="r">Oldest unpaid</th><th>Last payment</th></tr></thead>
-    <tbody><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/745189dc-8ef0-461e-a812-e4d1d63393f1/" data-fill='{"_title":"Customer A (demo) (C\u002DA)"}'>
+    <tbody><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/6dc259b7-4fce-4408-8e64-e51eb5224cb5/" data-fill='{"_title":"Customer A (demo) (C\u002DA)"}'>
       <td data-label="ID" class="hide-m">C-A</td><td data-label="Customer">Customer A (demo)</td><td data-label="Route" class="hide-m">Route A (demo)</td>
       <td data-label="Outstanding" class="r" data-v="1000.00">Rs. 1,000</td>
       <td data-label="Limit" class="r hide-m" data-v="5000.00">Rs. 5,000</td>
       <td data-label="Oldest unpaid" class="r" data-v="0">0 days</td>
-      <td data-label="Last payment" class="hide-m" data-v="2026-12-18T13:21:38.224471+05:30">18 Dec 2026</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/5ccd3589-26c1-4d97-b9c0-17e93f2a089e/" data-fill='{"_title":"Customer D (demo) (C\u002DD)"}'>
+      <td data-label="Last payment" class="hide-m" data-v="2026-12-19T09:13:31.990536+05:30">19 Dec 2026</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/134c5ffe-6c8a-4b71-8f32-7f2bb791cd4e/" data-fill='{"_title":"Customer D (demo) (C\u002DD)"}'>
       <td data-label="ID" class="hide-m">C-D</td><td data-label="Customer">Customer D (demo)</td><td data-label="Route" class="hide-m">Route B (demo)</td>
       <td data-label="Outstanding" class="r" data-v="1000.00">Rs. 1,000</td>
       <td data-label="Limit" class="r hide-m" data-v="3000.00">Rs. 3,000</td>
       <td data-label="Oldest unpaid" class="r" data-v="0">0 days</td>
-      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/98683f78-2785-4142-8574-de8fd604d50b/" data-fill='{"_title":"Customer C (demo) (C\u002DC)"}'>
+      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/a87fb305-bf4c-481f-bffb-99194f15b141/" data-fill='{"_title":"Customer C (demo) (C\u002DC)"}'>
       <td data-label="ID" class="hide-m">C-C</td><td data-label="Customer">Customer C (demo)</td><td data-label="Route" class="hide-m">Route A (demo)</td>
       <td data-label="Outstanding" class="r" data-v="0.00">Rs. 0</td>
       <td data-label="Limit" class="r hide-m" data-v="0.00">No credit</td>
       <td data-label="Oldest unpaid" class="r" data-v="-1">—</td>
-      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/ae37f251-d948-411c-b83c-381a3c0ae514/" data-fill='{"_title":"Customer F (demo) (C\u002DF)"}'>
+      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/54b63293-1376-4f0f-8246-e4822b136ee9/" data-fill='{"_title":"Customer F (demo) (C\u002DF)"}'>
       <td data-label="ID" class="hide-m">C-F</td><td data-label="Customer">Customer F (demo)</td><td data-label="Route" class="hide-m">Route B (demo)</td>
       <td data-label="Outstanding" class="r" data-v="0.00">Rs. 0</td>
       <td data-label="Limit" class="r hide-m" data-v="1000.00">Rs. 1,000</td>
       <td data-label="Oldest unpaid" class="r" data-v="-1">—</td>
-      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/3483fbe9-e721-42c8-a79d-5c236e00ce0b/" data-fill='{"_title":"Customer B (demo) (C\u002DB)"}'>
+      <td data-label="Last payment" class="hide-m" data-v="">—</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/c80cfb4e-12ed-400d-b4b2-da0fe8156d9b/" data-fill='{"_title":"Customer B (demo) (C\u002DB)"}'>
       <td data-label="ID" class="hide-m">C-B</td><td data-label="Customer">Customer B (demo)</td><td data-label="Route" class="hide-m">Route A (demo)</td>
       <td data-label="Outstanding" class="r" data-v="0.00">Rs. 0</td>
       <td data-label="Limit" class="r hide-m" data-v="2000.00">Rs. 2,000</td>
       <td data-label="Oldest unpaid" class="r" data-v="-1">—</td>
-      <td data-label="Last payment" class="hide-m" data-v="2026-12-18T13:21:37.964119+05:30">18 Dec 2026</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/34bcb282-ad93-4e4e-9437-f50a50de9a73/" data-fill='{"_title":"Customer E (demo) (C\u002DE)"}'>
+      <td data-label="Last payment" class="hide-m" data-v="2026-12-19T09:13:31.750109+05:30">19 Dec 2026</td></tr><tr class="clickable" tabindex="0" data-open="dlg-ledger" data-load="/ashapura-mis-demo/accountant/p/finance/ledger/29b0628b-c219-4864-99fa-53047acda8d4/" data-fill='{"_title":"Customer E (demo) (C\u002DE)"}'>
       <td data-label="ID" class="hide-m">C-E</td><td data-label="Customer">Customer E (demo)</td><td data-label="Route" class="hide-m">Route B (demo)</td>
       <td data-label="Outstanding" class="r" data-v="0.00">Rs. 0</td>
       <td data-label="Limit" class="r hide-m" data-v="0.00">No credit</td>
       <td data-label="Oldest unpaid" class="r" data-v="-1">—</td>
-      <td data-label="Last payment" class="hide-m" data-v="2026-12-18T13:21:37.981531+05:30">18 Dec 2026</td></tr></tbody>
+      <td data-label="Last payment" class="hide-m" data-v="2026-12-19T09:13:31.772358+05:30">19 Dec 2026</td></tr></tbody>
   </table></div>
 
 </div>
@@ -153,17 +156,18 @@
     <div class="notice notice-bad" data-error role="alert" hidden></div>
 
     <div class="field"><label class="label" for="oc-c">Customer <span class="text-error">*</span></label>
-      <select id="oc-c" name="customer_id" class="input" required><option value="">Choose…</option><option value="745189dc-8ef0-461e-a812-e4d1d63393f1" data-outstanding="1000.00">Customer A (demo) · Rs. 1,000</option><option value="5ccd3589-26c1-4d97-b9c0-17e93f2a089e" data-outstanding="1000.00">Customer D (demo) · Rs. 1,000</option></select>
+      <select id="oc-c" name="customer_id" class="input" required><option value="">Choose…</option><option value="6dc259b7-4fce-4408-8e64-e51eb5224cb5" data-outstanding="1000.00">Customer A (demo) · Rs. 1,000</option><option value="134c5ffe-6c8a-4b71-8f32-7f2bb791cd4e" data-outstanding="1000.00">Customer D (demo) · Rs. 1,000</option></select>
       </div>
     <dl class="kv" data-diff="customer_id:outstanding" data-diff-field="payments.0.amount" hidden><div><dt>Outstanding</dt><dd class="text-warning" data-diff-now></dd></div><div><dt>After this payment</dt><dd data-diff-then></dd></div></dl>
     <div class="field"><label class="label" for="oc-a">Amount (Rs.) <span class="text-error">*</span></label><input id="oc-a" name="payments.0.amount" class="input input-big num" type="number" inputmode="decimal" min="0.01" step="0.01" required>
       <p class="text-sm font-medium text-error" data-warn="payments.0.amount" data-ref="customer_id:outstanding" data-cmp="gt" hidden>More than the outstanding balance. Advance payments are not enabled.</p></div>
     <div class="field"><label class="label" for="oc-m">Method</label><select id="oc-m" name="payments.0.method" class="input"><option value="cash">Cash</option><option value="upi">UPI</option><option value="bank_transfer">Bank transfer</option></select></div>
-    <div class="field" data-show-when="payments.0.method=cash"><label class="label" for="oc-p">Cash kept at</label><select id="oc-p" name="plant_id" class="input"><option value="f2b48a6f-241d-402e-9e5a-7c7738f9ea36">PLANT1 · Main Plant (demo)</option></select></div>
+    <div class="field" data-show-when="payments.0.method=cash"><label class="label" for="oc-p">Cash kept at</label><select id="oc-p" name="plant_id" class="input"><option value="51ac5e79-d76e-4ba4-b72e-58aafd41555d">PLANT1 · Main Plant (demo)</option></select></div>
     <div class="field" data-show-when="payments.0.method=upi,bank_transfer"><label class="label" for="oc-r">Reference / UTR</label><input id="oc-r" name="payments.0.reference" class="input" maxlength="100"></div>
   </div>
   <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary">Save receipt</button></div>
 </form></dialog>
+
 
 
 

@@ -32,6 +32,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/accountant/p/reports/daily/" class="nav-link" title="Daily Summary"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#layers"></use></svg><span class="truncate" data-hide-collapsed>Daily Summary</span></a></li><li><a href="/ashapura-mis-demo/accountant/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -70,9 +71,10 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Trip Management</h1><p class="page-s">Plan trips: vehicle, driver, route and planned water. The plant loads the water; the driver accepts it.</p></div>
   <div class="no-print flex flex-wrap gap-2">
-    <form method="get"><label class="sr-only" for="t-date">Trip date</label><input id="t-date" class="input w-auto" type="date" name="date" value="2026-12-18" data-autosubmit></form>
+    <form method="get"><label class="sr-only" for="t-date">Trip date</label><input id="t-date" class="input w-auto" type="date" name="date" value="2026-12-19" data-autosubmit></form>
     
   </div></div>
 <div id="page" hx-get="/ashapura-mis-demo/accountant/p/trips/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
@@ -80,22 +82,22 @@
 
 <div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching trips.">
   <thead><tr><th>Trip</th><th>Date</th><th>Vehicle</th><th>Driver</th><th>Route</th><th class="r">Issued</th><th class="r">Delivered</th><th class="r">Sales</th><th>Stops</th><th>Status</th></tr></thead>
-  <tbody><tr class="clickable" data-open="dlg-trip-4b517733-6d12-4727-a2ba-59c7cd2fb5f4" tabindex="0">
-    <td data-label="Trip">TR-261218-0001</td><td data-label="Date" class="hide-m" data-v="2026-12-18">18 Dec 2026</td>
+  <tbody><tr class="clickable" data-open="dlg-trip-30d86444-4a6a-4ce4-99f8-2e9f31dee847" tabindex="0">
+    <td data-label="Trip">TR-261219-0001</td><td data-label="Date" class="hide-m" data-v="2026-12-19">19 Dec 2026</td>
     <td data-label="Vehicle">V01 · Vehicle 01</td><td data-label="Driver">Demo Driver One</td><td data-label="Route" class="hide-m">Route A (demo)</td>
     <td data-label="Issued" class="r" data-v="10000.00">10,000 L</td>
     <td data-label="Delivered" class="r hide-m">7,000 L</td>
     <td data-label="Sales" class="r hide-m" data-v="4000.00">Rs. 4,000</td>
     <td data-label="Stops" class="hide-m">3/5</td>
-    <td data-label="Status"><span class="badge badge-good">Closed</span></td></tr><tr class="clickable" data-open="dlg-trip-dcabcd81-a108-4988-9c6d-15228d0ccdd0" tabindex="0">
-    <td data-label="Trip">TR-261218-0003</td><td data-label="Date" class="hide-m" data-v="2026-12-18">18 Dec 2026</td>
+    <td data-label="Status"><span class="badge badge-good">Closed</span></td></tr><tr class="clickable" data-open="dlg-trip-41656761-e33a-46ae-8122-a8f07b2371f6" tabindex="0">
+    <td data-label="Trip">TR-261219-0003</td><td data-label="Date" class="hide-m" data-v="2026-12-19">19 Dec 2026</td>
     <td data-label="Vehicle">V01 · Vehicle 01</td><td data-label="Driver">Demo Driver One</td><td data-label="Route" class="hide-m">Route A (demo)</td>
     <td data-label="Issued" class="r" data-v="6000.00">6,000 L</td>
     <td data-label="Delivered" class="r hide-m">1,500 L</td>
     <td data-label="Sales" class="r hide-m" data-v="1500.00">Rs. 1,500</td>
     <td data-label="Stops" class="hide-m">1/5</td>
-    <td data-label="Status"><span class="badge badge-good">Active</span></td></tr><tr class="clickable" data-open="dlg-trip-1d741886-2a2e-4df5-9cda-fe3d63fd0f90" tabindex="0">
-    <td data-label="Trip">TR-261218-0002</td><td data-label="Date" class="hide-m" data-v="2026-12-18">18 Dec 2026</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td></tr><tr class="clickable" data-open="dlg-trip-f8f8fd73-0411-4d6a-8e64-9d1ac5d2d988" tabindex="0">
+    <td data-label="Trip">TR-261219-0002</td><td data-label="Date" class="hide-m" data-v="2026-12-19">19 Dec 2026</td>
     <td data-label="Vehicle">V02 · Vehicle 02</td><td data-label="Driver">Demo Driver Two</td><td data-label="Route" class="hide-m">Route B (demo)</td>
     <td data-label="Issued" class="r" data-v="8000.00">8,000 L</td>
     <td data-label="Delivered" class="r hide-m">6,000 L</td>
@@ -106,12 +108,12 @@
 
 
 
-<dialog id="dlg-trip-4b517733-6d12-4727-a2ba-59c7cd2fb5f4" class="dlg dlg-wide">
-  <div class="dlg-h"><h2 class="dlg-t">TR-261218-0001 · V01 · Vehicle 01</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+<dialog id="dlg-trip-30d86444-4a6a-4ce4-99f8-2e9f31dee847" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">TR-261219-0001 · V01 · Vehicle 01</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
   <div class="dlg-b grid gap-4 md:grid-cols-2">
     <dl class="kv"><div><dt>Status</dt><dd><span class="badge badge-good">Closed</span></dd></div><div><dt>Driver</dt><dd>Demo Driver One</dd></div><div><dt>Route</dt><dd>Route A (demo)</dd></div>
-      <div><dt>Started</dt><dd>01:21 pm</dd></div><div><dt>Ended</dt><dd>01:21 pm</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
+      <div><dt>Started</dt><dd>09:13 am</dd></div><div><dt>Ended</dt><dd>09:13 am</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
     <dl class="kv"><div><dt>Issued by plant</dt><dd>10,000 L</dd></div><div><dt>To customers</dt><dd>4,000 L</dd></div>
       <div><dt>To ATMs</dt><dd>3,000 L</dd></div><div><dt>Returned</dt><dd>3,000 L</dd></div>
       <div><dt>Sales</dt><dd>Rs. 4,000</dd></div><div><dt>Customer cash</dt><dd>Rs. 1,500</dd></div>
@@ -121,12 +123,12 @@
   
 </dialog>
 
-<dialog id="dlg-trip-dcabcd81-a108-4988-9c6d-15228d0ccdd0" class="dlg dlg-wide">
-  <div class="dlg-h"><h2 class="dlg-t">TR-261218-0003 · V01 · Vehicle 01</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+<dialog id="dlg-trip-41656761-e33a-46ae-8122-a8f07b2371f6" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">TR-261219-0003 · V01 · Vehicle 01</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
   <div class="dlg-b grid gap-4 md:grid-cols-2">
     <dl class="kv"><div><dt>Status</dt><dd><span class="badge badge-good">Active</span></dd></div><div><dt>Driver</dt><dd>Demo Driver One</dd></div><div><dt>Route</dt><dd>Route A (demo)</dd></div>
-      <div><dt>Started</dt><dd>01:21 pm</dd></div><div><dt>Ended</dt><dd>—</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
+      <div><dt>Started</dt><dd>09:13 am</dd></div><div><dt>Ended</dt><dd>—</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
     <dl class="kv"><div><dt>Issued by plant</dt><dd>6,000 L</dd></div><div><dt>To customers</dt><dd>1,500 L</dd></div>
       <div><dt>To ATMs</dt><dd>0 L</dd></div><div><dt>Returned</dt><dd>0 L</dd></div>
       <div><dt>Sales</dt><dd>Rs. 1,500</dd></div><div><dt>Customer cash</dt><dd>Rs. 1,000</dd></div>
@@ -136,12 +138,12 @@
   
 </dialog>
 
-<dialog id="dlg-trip-1d741886-2a2e-4df5-9cda-fe3d63fd0f90" class="dlg dlg-wide">
-  <div class="dlg-h"><h2 class="dlg-t">TR-261218-0002 · V02 · Vehicle 02</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+<dialog id="dlg-trip-f8f8fd73-0411-4d6a-8e64-9d1ac5d2d988" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">TR-261219-0002 · V02 · Vehicle 02</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
   <div class="dlg-b grid gap-4 md:grid-cols-2">
     <dl class="kv"><div><dt>Status</dt><dd><span class="badge badge-good">Closed</span></dd></div><div><dt>Driver</dt><dd>Demo Driver Two</dd></div><div><dt>Route</dt><dd>Route B (demo)</dd></div>
-      <div><dt>Started</dt><dd>01:21 pm</dd></div><div><dt>Ended</dt><dd>01:21 pm</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
+      <div><dt>Started</dt><dd>09:13 am</dd></div><div><dt>Ended</dt><dd>09:13 am</dd></div><div><dt>Notes</dt><dd>—</dd></div></dl>
     <dl class="kv"><div><dt>Issued by plant</dt><dd>8,000 L</dd></div><div><dt>To customers</dt><dd>4,000 L</dd></div>
       <div><dt>To ATMs</dt><dd>2,000 L</dd></div><div><dt>Returned</dt><dd>2,000 L</dd></div>
       <div><dt>Sales</dt><dd>Rs. 4,000</dd></div><div><dt>Customer cash</dt><dd>Rs. 3,000</dd></div>

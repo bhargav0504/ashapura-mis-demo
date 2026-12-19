@@ -1,3 +1,0 @@
-﻿date,receipt_no,source,from,vehicle,method,kind,amount_rs,verification,to_current_sale_rs,to_old_credit_rs
-2026-12-18,RC-261218-0003,customer,Customer E (demo),V02,cash,cash,3000.00,not_required,3000.00,0.00
-2026-12-18,AC-261218-0002,atm,Water ATM 03,V02,cash,cash,1500.00,not_required,0.00,0.00

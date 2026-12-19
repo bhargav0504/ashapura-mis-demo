@@ -31,6 +31,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/reports/" class="nav-link" title="Reports &amp; Export" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -68,14 +69,15 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Reports &amp; Export</h1><p class="page-s">Every report is built from the transaction ledgers. Exports are logged in the audit trail.</p></div></div>
 <section class="card mb-4"><div class="card-b">
   <form method="get" class="grid items-end gap-3 md:grid-cols-[2fr_1fr_1fr_1.5fr_auto]">
     <input type="hidden" name="run" value="1">
     <div class="field"><label class="label" for="r-kind">Report</label><select id="r-kind" name="kind" class="input"><option value="deliveries" selected>Customer deliveries</option><option value="atm">Water ATM refills &amp; collections</option><option value="vehicle_summary">Vehicle / trip summary</option><option value="water_movements">Water movement ledger</option></select></div>
-    <div class="field"><label class="label" for="r-from">From</label><input id="r-from" name="from" type="date" class="input" value="2026-12-01" max="2026-12-18"></div>
-    <div class="field"><label class="label" for="r-to">To</label><input id="r-to" name="to" type="date" class="input" value="2026-12-18" max="2026-12-18"></div>
-    <div class="field"><label class="label" for="r-veh">Vehicle</label><select id="r-veh" name="vehicle_id" class="input"><option value="">All vehicles</option><option value="61f7029f-89e7-464f-a4ce-8e5b9ae771ef">V01 · Vehicle 01</option><option value="218304d1-c3f4-45f4-a714-54a061782b38">V02 · Vehicle 02</option></select><p class="help">Used by deliveries, collections, trips, water movements and reconciliations.</p></div>
+    <div class="field"><label class="label" for="r-from">From</label><input id="r-from" name="from" type="date" class="input" value="2026-12-01" max="2026-12-19"></div>
+    <div class="field"><label class="label" for="r-to">To</label><input id="r-to" name="to" type="date" class="input" value="2026-12-19" max="2026-12-19"></div>
+    <div class="field"><label class="label" for="r-veh">Vehicle</label><select id="r-veh" name="vehicle_id" class="input"><option value="">All vehicles</option><option value="ab3275c6-826d-4d6a-a621-4c58ec569e52">V01 · Vehicle 01</option><option value="d6dcdc31-3858-458c-92ec-6065f464aa77">V02 · Vehicle 02</option></select><p class="help">Used by deliveries, collections, trips, water movements and reconciliations.</p></div>
     <button class="btn btn-primary"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#play"></use></svg>Show</button>
   </form>
   

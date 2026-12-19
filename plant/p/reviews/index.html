@@ -31,6 +31,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -68,6 +69,7 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Reconciliation &amp; Reviews</h1><p class="page-s">Everything waiting for a decision. Every decision needs a note and is kept in the audit log.</p></div></div>
 <div id="page" hx-get="/ashapura-mis-demo/plant/p/reviews/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
 
@@ -84,17 +86,17 @@
 <section data-panel="reconciliations">
   <div class="tbl-wrap"><table class="tbl" data-table data-search>
     <thead><tr><th>Ref</th><th>Vehicle</th><th>Driver</th><th>Type</th><th class="r">Water diff.</th><th class="r">Cash diff.</th><th>Sent</th><th>Status</th></tr></thead>
-    <tbody><tr class="clickable" data-open="dlg-rec-1bc7131b-37eb-4bd1-82a5-fb83bd438663" tabindex="0">
-      <td data-label="Ref">RN-261218-0002</td><td data-label="Vehicle">V02</td><td data-label="Driver" class="hide-m">Demo Driver Two</td>
+    <tbody><tr class="clickable" data-open="dlg-rec-8aec56bf-5e1c-44c9-acc5-3a118a4f3154" tabindex="0">
+      <td data-label="Ref">RN-261219-0002</td><td data-label="Vehicle">V02</td><td data-label="Driver" class="hide-m">Demo Driver Two</td>
       <td data-label="Type" class="hide-m">End of day</td>
       <td data-label="Water diff." class="r" data-v="0.00">0 L</td>
       <td data-label="Cash diff." class="r" data-v="0.00">Rs. 0</td>
-      <td data-label="Sent" class="hide-m" data-v="2026-12-18T13:21:38.136822+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr><tr class="clickable" data-open="dlg-rec-e22955b0-488b-4e31-820c-e91ad6e9c75c" tabindex="0">
-      <td data-label="Ref">RN-261218-0001</td><td data-label="Vehicle">V01</td><td data-label="Driver" class="hide-m">Demo Driver One</td>
+      <td data-label="Sent" class="hide-m" data-v="2026-12-19T09:13:31.897261+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr><tr class="clickable" data-open="dlg-rec-6355f097-bda9-48fd-b893-6d5dda3bb00d" tabindex="0">
+      <td data-label="Ref">RN-261219-0001</td><td data-label="Vehicle">V01</td><td data-label="Driver" class="hide-m">Demo Driver One</td>
       <td data-label="Type" class="hide-m">End of day</td>
       <td data-label="Water diff." class="r" data-v="0.00">0 L</td>
       <td data-label="Cash diff." class="r" data-v="0.00">Rs. 0</td>
-      <td data-label="Sent" class="hide-m" data-v="2026-12-18T13:21:38.065251+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr></tbody>
+      <td data-label="Sent" class="hide-m" data-v="2026-12-19T09:13:31.852542+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr></tbody>
   </table></div>
 </section>
 <section data-panel="discrepancies" hidden>
@@ -111,12 +113,13 @@
 </section>
 <section data-panel="digital" hidden>
   
+  
   <div class="tbl-wrap"><table class="tbl" data-table>
     <thead><tr><th>Receipt</th><th>Method</th><th>From</th><th>Vehicle</th><th>Reference</th><th class="r">Amount</th><th>When</th></tr></thead>
     <tbody><tr class="clickable">
-      <td data-label="Receipt">RC-261218-0002</td><td data-label="Method">UPI</td><td data-label="From">Customer B (demo)</td>
+      <td data-label="Receipt">RC-261219-0002</td><td data-label="Method">UPI</td><td data-label="From">Customer B (demo)</td>
       <td data-label="Vehicle" class="hide-m">V01</td><td data-label="Reference" class="hide-m">UPI-DEMO-0001</td>
-      <td data-label="Amount" class="r" data-v="2000.00">Rs. 2,000</td><td data-label="When" class="hide-m" data-v="2026-12-18T13:21:37.964119+05:30">just now</td></tr></tbody>
+      <td data-label="Amount" class="r" data-v="2000.00">Rs. 2,000</td><td data-label="When" class="hide-m" data-v="2026-12-19T09:13:31.750109+05:30">just now</td></tr></tbody>
   </table></div>
 </section>
 <section data-panel="sync" hidden>
@@ -125,8 +128,8 @@
 </div>
 
 
-<dialog id="dlg-rec-1bc7131b-37eb-4bd1-82a5-fb83bd438663" class="dlg dlg-wide">
-  <div class="dlg-h"><h2 class="dlg-t">RN-261218-0002 · V02 · Demo Driver Two</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+<dialog id="dlg-rec-8aec56bf-5e1c-44c9-acc5-3a118a4f3154" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">RN-261219-0002 · V02 · Demo Driver Two</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
   <div class="dlg-b grid gap-5 md:grid-cols-2">
     
@@ -175,12 +178,12 @@
     
     
   </div>
-  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/1bc7131b-37eb-4bd1-82a5-fb83bd438663/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
+  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/8aec56bf-5e1c-44c9-acc5-3a118a4f3154/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
   </div>
 </dialog>
 
-<dialog id="dlg-rec-e22955b0-488b-4e31-820c-e91ad6e9c75c" class="dlg dlg-wide">
-  <div class="dlg-h"><h2 class="dlg-t">RN-261218-0001 · V01 · Demo Driver One</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+<dialog id="dlg-rec-6355f097-bda9-48fd-b893-6d5dda3bb00d" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">RN-261219-0001 · V01 · Demo Driver One</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
 
   <div class="dlg-b grid gap-5 md:grid-cols-2">
     
@@ -229,7 +232,7 @@
     
     
   </div>
-  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/e22955b0-488b-4e31-820c-e91ad6e9c75c/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
+  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/6355f097-bda9-48fd-b893-6d5dda3bb00d/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
   </div>
 </dialog>
 

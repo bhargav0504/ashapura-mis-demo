@@ -1,3 +1,0 @@
-﻿date,trip,vehicle,driver,route,status,issued_l,delivered_customers_l,delivered_atms_l,returned_l,deliveries,sales_rs,customer_cash_rs,customer_digital_rs,atm_cash_rs,atm_digital_rs,credit_recovered_rs,credit_given_rs,handed_over_rs,stops_total,stops_done,stops_skipped
-2026-12-18,TR-261218-0001,V01,Demo Driver One,Route A (demo),closed,10000.00,4000.00,3000.00,3000.00,2,4000.00,1500.00,2000.00,2000.00,0.00,0.00,500.00,3500.00,5,3,2
-2026-12-18,TR-261218-0003,V01,Demo Driver One,Route A (demo),active,6000.00,1500.00,0.00,0.00,1,1500.00,1000.00,0.00,0.00,0.00,0.00,500.00,0.00,5,1,0

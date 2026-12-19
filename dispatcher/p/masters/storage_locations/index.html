@@ -32,6 +32,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -70,6 +71,7 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Storage Location Master</h1><p class="page-s">Records are never deleted: mark them inactive instead. Every change is audited.</p></div>
   <div class="no-print flex flex-wrap items-center gap-3">
     <form method="get" class="flex items-center gap-2"><input id="m-inactive" type="checkbox" name="inactive" value="1" class="h-5 w-5 accent-navy"  data-autosubmit><label for="m-inactive" class="text-sm">Show inactive</label></form>
@@ -81,11 +83,11 @@
 
 <div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching records.">
   <thead><tr><th>Location code</th><th>Location name</th><th>Type</th><th class="r">Capacity (L)</th><th>Status</th></tr></thead>
-  <tbody><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;6bb1775f-7b15-4930-9ca8-767b63d548ec&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;TANK1&quot;, &quot;name&quot;: &quot;Main Tank (demo)&quot;, &quot;location_type&quot;: &quot;main_plant&quot;, &quot;plant&quot;: &quot;f2b48a6f-241d-402e-9e5a-7c7738f9ea36&quot;, &quot;address&quot;: &quot;&quot;, &quot;capacity_l&quot;: &quot;100000&quot;, &quot;min_threshold_l&quot;: &quot;10000&quot;, &quot;notes&quot;: &quot;&quot;}">
+  <tbody><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;b8be8984-901f-4aa9-9b08-ce13e2f922cb&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;TANK1&quot;, &quot;name&quot;: &quot;Main Tank (demo)&quot;, &quot;location_type&quot;: &quot;main_plant&quot;, &quot;plant&quot;: &quot;51ac5e79-d76e-4ba4-b72e-58aafd41555d&quot;, &quot;address&quot;: &quot;&quot;, &quot;capacity_l&quot;: &quot;100000&quot;, &quot;min_threshold_l&quot;: &quot;10000&quot;, &quot;notes&quot;: &quot;&quot;}">
     <td data-label="Location code" class="" data-v="TANK1">TANK1</td><td data-label="Location name" class="" data-v="Main Tank (demo)">Main Tank (demo)</td><td data-label="Type" class="" data-v="main_plant">Main plant</td><td data-label="Capacity (L)" class="r hide-m" data-v="100000.00">1,00,000 L</td>
     <td data-label="Status"><span class="badge badge-good">Active</span></td>
     
-  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;5b38323e-51ed-42cf-be10-11101f81c1fc&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;TANK2&quot;, &quot;name&quot;: &quot;Reserve Tank (demo)&quot;, &quot;location_type&quot;: &quot;storage_tank&quot;, &quot;plant&quot;: &quot;f2b48a6f-241d-402e-9e5a-7c7738f9ea36&quot;, &quot;address&quot;: &quot;&quot;, &quot;capacity_l&quot;: &quot;50000&quot;, &quot;min_threshold_l&quot;: &quot;5000&quot;, &quot;notes&quot;: &quot;&quot;}">
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;8fc36d80-941e-446c-956c-813f668f13da&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;TANK2&quot;, &quot;name&quot;: &quot;Reserve Tank (demo)&quot;, &quot;location_type&quot;: &quot;storage_tank&quot;, &quot;plant&quot;: &quot;51ac5e79-d76e-4ba4-b72e-58aafd41555d&quot;, &quot;address&quot;: &quot;&quot;, &quot;capacity_l&quot;: &quot;50000&quot;, &quot;min_threshold_l&quot;: &quot;5000&quot;, &quot;notes&quot;: &quot;&quot;}">
     <td data-label="Location code" class="" data-v="TANK2">TANK2</td><td data-label="Location name" class="" data-v="Reserve Tank (demo)">Reserve Tank (demo)</td><td data-label="Type" class="" data-v="storage_tank">Storage tank</td><td data-label="Capacity (L)" class="r hide-m" data-v="50000.00">50,000 L</td>
     <td data-label="Status"><span class="badge badge-good">Active</span></td>
     
@@ -141,7 +143,7 @@
       <div class="field">
       
         <label class="label" for="mf-plant">Plant / factory <span class="text-error">*</span></label>
-        <select id="mf-plant" name="plant" class="input" data-keep required><option value="">None</option><option value="f2b48a6f-241d-402e-9e5a-7c7738f9ea36">PLANT1 · Main Plant (demo)</option></select>
+        <select id="mf-plant" name="plant" class="input" data-keep required><option value="">None</option><option value="51ac5e79-d76e-4ba4-b72e-58aafd41555d">PLANT1 · Main Plant (demo)</option></select>
         
         
       

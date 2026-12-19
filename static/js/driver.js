@@ -184,6 +184,7 @@
     const loads = (d.loads || []).filter((l) => l.status === "issued");
     const box = $('[data-d="loads"]');
     box.replaceChildren(...loads.map(loadCard));
+    $('[data-d="floats"]').replaceChildren(...(d.floats || []).filter((x) => x.status === "issued").map(floatCard));
     const open = tr.status === "planned" || tr.status === "active";
     const ww = $('[data-d="waiting-water"]');
     if (!loads.length && water <= 0 && open) {
@@ -232,6 +233,23 @@
     });
     const no = el("button", "btn btn-secondary btn-xl", t("report_difference")); no.type = "button";
     no.addEventListener("click", () => openDialog("dlg-dispute", { load_id: l.id }));
+    g.append(ok, no); c.append(g);
+    return c;
+  }
+
+  function floatCard(fl) {
+    const c = el("section", "rounded-2xl border-2 border-warning/40 bg-warning-50 p-4");
+    c.append(el("div", "text-sm font-semibold text-muted", t("opening_cash_given")), el("div", "num text-3xl font-extrabold text-navy", RS(pFromRupees(fl.amount))),
+      el("div", "text-xs text-muted", fl.ref));
+    const g = el("div", "mt-3 grid grid-cols-2 gap-2");
+    const ok = el("button", "btn btn-success btn-xl", t("accept_cash")); ok.type = "button";
+    ok.addEventListener("click", async () => {
+      ok.disabled = true;
+      try { await window.amsPost("/api/cmd/respond_opening_cash", { idem: window.amsUuid(), payload: { float_id: fl.id, accept: true } }); toast("good", t("accept_cash")); await load(); }
+      catch (e) { toast("bad", e.message); } finally { ok.disabled = false; }
+    });
+    const no = el("button", "btn btn-secondary btn-xl", t("report_difference")); no.type = "button";
+    no.addEventListener("click", () => openDialog("dlg-float-dispute", { float_id: fl.id }));
     g.append(ok, no); c.append(g);
     return c;
   }
@@ -535,6 +553,9 @@
     if (op === "respond_load") {
       if (!(qty(v("reported_qty_l")) >= 0) || v("reported_qty_l") === "" || !v("note")) { setErrors(f, [`${t("reported_qty")} / ${t("reason")}`]); return; }
       payload = { load_id: v("load_id"), accept: false, reported_qty_l: v("reported_qty_l"), note: v("note") };
+    } else if (op === "respond_opening_cash") {
+      if (v("reported_amount") === "" || toPaise(v("reported_amount")) === null || !v("note")) { setErrors(f, [`${t("reported_amount")} / ${t("reason")}`]); return; }
+      payload = { float_id: v("float_id"), accept: false, reported_amount: v("reported_amount"), note: v("note") };
     } else if (op === "skip_stop") {
       payload = { trip_stop_id: v("trip_stop_id"), reason: v("reason"), gps: await getGps() };
       label = `${t("skip_stop")} ${$('[data-o="stop-name"]', f.closest("dialog")).textContent}`; offline = true;
@@ -553,7 +574,7 @@
         if (r.mode === "synced") await load(); else await refreshQueue();
       } else {
         await window.amsPost(`/api/cmd/${op}`, { idem: window.amsUuid(), payload });
-        toast("good", op === "respond_load" ? t("report_difference") : t("saved_online"));
+        toast("good", op === "respond_load" || op === "respond_opening_cash" ? t("report_difference") : t("saved_online"));
         f.closest("dialog").close();
         await load();
       }
@@ -654,7 +675,9 @@
     const wd = R("w-diff"), cd = R("c-diff");
     wd.hidden = s.wDiff === null; if (s.wDiff !== null) { wd.className = `notice ${s.wDiff === 0 ? "notice-good" : "notice-warn"}`; wd.textContent = `${t("difference")}: ${L(s.wDiff, true)}`; }
     cd.hidden = s.cDiff === null; if (s.cDiff !== null) { cd.className = `notice ${s.cDiff === 0 ? "notice-good" : "notice-warn"}`; cd.textContent = `${t("difference")}: ${RS(s.cDiff, true)}`; }
-    R("plant-box").hidden = !(s.retN > 0 || s.handP > 0);
+    const toOffice = val(s.f, "cash_to") === "office";
+    R("cashto-box").hidden = !(s.handP > 0);
+    R("plant-box").hidden = !(s.retN > 0 || (s.handP > 0 && !toOffice));
     R("storage-box").hidden = !(s.retN > 0);
     R("carry").textContent = `${L(s.expW - s.retN)} · ${RS(s.expC - s.handP)}`;
     R("reason-box").hidden = !s.needReason;
@@ -685,7 +708,8 @@
     try {
       const r = await window.amsPost("/api/cmd/submit_reconciliation", { idem: f.dataset.idem, payload: {
         trip_id: trip().id, kind: s.kind, measured_water_l: s.unmeasured ? null : val(f, "measured_water_l"), counted_cash: rupeeStr(s.cC),
-        return_water_l: String(s.retN), handover_cash: rupeeStr(s.handP), plant_id: s.retN > 0 || s.handP > 0 ? val(f, "plant_id") || null : null,
+        return_water_l: String(s.retN), handover_cash: rupeeStr(s.handP), cash_to: val(f, "cash_to") || "plant",
+        plant_id: s.retN > 0 || (s.handP > 0 && val(f, "cash_to") !== "office") ? val(f, "plant_id") || null : null,
         storage_id: s.retN > 0 ? val(f, "storage_id") || null : null, reason: val(f, "reason"), gps: await getGps() } });
       delete f.dataset.idem;
       toast("good", `${r.ref} · ${String(r.status || "").replace(/_/g, " ")}`);
@@ -741,7 +765,7 @@
     const op = f.dataset.dform;
     if (op === "submit_reconciliation") return confirmRecon();
     if (op === "record_expense") return submitExpense(f);
-    if (["respond_load", "skip_stop", "request_correction"].includes(op)) return submitDialog(f);
+    if (["respond_load", "respond_opening_cash", "skip_stop", "request_correction"].includes(op)) return submitDialog(f);
     const view = Object.keys(FORM_OF).find((k) => FORM_OF[k] === op);
     if (view) submitEntry(view, f);
   });

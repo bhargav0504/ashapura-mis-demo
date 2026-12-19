@@ -32,6 +32,7 @@
 <ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li></ul></div>
 </nav>
 
+    
     <div class="border-t border-white/10 p-3">
       <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
     </div>
@@ -70,6 +71,7 @@
     <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
       <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
       
+      
 <div class="page-h"><div><h1 class="page-t">Route Master</h1><p class="page-s">Records are never deleted: mark them inactive instead. Every change is audited.</p></div>
   <div class="no-print flex flex-wrap items-center gap-3">
     <form method="get" class="flex items-center gap-2"><input id="m-inactive" type="checkbox" name="inactive" value="1" class="h-5 w-5 accent-navy"  data-autosubmit><label for="m-inactive" class="text-sm">Show inactive</label></form>
@@ -81,19 +83,19 @@
 
 <div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching records.">
   <thead><tr><th>Route code</th><th>Route name</th><th>Area</th><th>Delivery frequency</th><th>Status</th><th data-nosort><span class="sr-only">Actions</span></th></tr></thead>
-  <tbody><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;RA&quot;, &quot;name&quot;: &quot;Route A (demo)&quot;, &quot;start_plant&quot;: &quot;f2b48a6f-241d-402e-9e5a-7c7738f9ea36&quot;, &quot;area&quot;: &quot;&quot;, &quot;frequency&quot;: &quot;daily&quot;, &quot;default_vehicle&quot;: &quot;61f7029f-89e7-464f-a4ce-8e5b9ae771ef&quot;, &quot;default_driver&quot;: &quot;8db884ba-5221-42e3-8108-e9a7f5d9d81d&quot;, &quot;instructions&quot;: &quot;&quot;}">
+  <tbody><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;f8178662-1fc6-47f9-83cb-468e3a405196&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;RA&quot;, &quot;name&quot;: &quot;Route A (demo)&quot;, &quot;start_plant&quot;: &quot;51ac5e79-d76e-4ba4-b72e-58aafd41555d&quot;, &quot;area&quot;: &quot;&quot;, &quot;frequency&quot;: &quot;daily&quot;, &quot;default_vehicle&quot;: &quot;ab3275c6-826d-4d6a-a621-4c58ec569e52&quot;, &quot;default_driver&quot;: &quot;ea0f92e5-ca34-4bbd-b3af-c7646427a043&quot;, &quot;instructions&quot;: &quot;&quot;}">
     <td data-label="Route code" class="" data-v="RA">RA</td><td data-label="Route name" class="" data-v="Route A (demo)">Route A (demo)</td><td data-label="Area" class="" data-v="">—</td><td data-label="Delivery frequency" class="hide-m" data-v="daily">Daily</td>
     <td data-label="Status"><span class="badge badge-good">Active</span></td>
     <td data-label="" class="no-print"><span class="flex gap-1">
-      <button type="button" class="btn btn-secondary btn-sm" data-open="dlg-stops" data-load="/ashapura-mis-demo/dispatcher/p/masters/routes/fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9/stops/" data-fill='{"_route":"Route A (demo)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-ordered"></use></svg>Stops</button>
-      <button type="button" class="btn btn-ghost btn-sm" aria-label="Copy route RA" data-open="dlg-copy" data-fill='{"route_id":"fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9","code":"RA-2","name":"Route A (demo) (copy)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#copy"></use></svg></button>
+      <button type="button" class="btn btn-secondary btn-sm" data-open="dlg-stops" data-load="/ashapura-mis-demo/dispatcher/p/masters/routes/f8178662-1fc6-47f9-83cb-468e3a405196/stops/" data-fill='{"_route":"Route A (demo)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-ordered"></use></svg>Stops</button>
+      <button type="button" class="btn btn-ghost btn-sm" aria-label="Copy route RA" data-open="dlg-copy" data-fill='{"route_id":"f8178662-1fc6-47f9-83cb-468e3a405196","code":"RA-2","name":"Route A (demo) (copy)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#copy"></use></svg></button>
     </span></td>
-  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;09cec2a9-2f38-4881-9dba-ada1fb84ebfd&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;RB&quot;, &quot;name&quot;: &quot;Route B (demo)&quot;, &quot;start_plant&quot;: &quot;f2b48a6f-241d-402e-9e5a-7c7738f9ea36&quot;, &quot;area&quot;: &quot;&quot;, &quot;frequency&quot;: &quot;daily&quot;, &quot;default_vehicle&quot;: &quot;218304d1-c3f4-45f4-a714-54a061782b38&quot;, &quot;default_driver&quot;: &quot;b3214773-ed66-4405-a581-eaa1f5ed8896&quot;, &quot;instructions&quot;: &quot;&quot;}">
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;7c36a35b-c32e-42ae-aab8-7cee8f10de14&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;RB&quot;, &quot;name&quot;: &quot;Route B (demo)&quot;, &quot;start_plant&quot;: &quot;51ac5e79-d76e-4ba4-b72e-58aafd41555d&quot;, &quot;area&quot;: &quot;&quot;, &quot;frequency&quot;: &quot;daily&quot;, &quot;default_vehicle&quot;: &quot;d6dcdc31-3858-458c-92ec-6065f464aa77&quot;, &quot;default_driver&quot;: &quot;6674e6e4-bba3-4dbc-b80b-0b1ce9dbd6bf&quot;, &quot;instructions&quot;: &quot;&quot;}">
     <td data-label="Route code" class="" data-v="RB">RB</td><td data-label="Route name" class="" data-v="Route B (demo)">Route B (demo)</td><td data-label="Area" class="" data-v="">—</td><td data-label="Delivery frequency" class="hide-m" data-v="daily">Daily</td>
     <td data-label="Status"><span class="badge badge-good">Active</span></td>
     <td data-label="" class="no-print"><span class="flex gap-1">
-      <button type="button" class="btn btn-secondary btn-sm" data-open="dlg-stops" data-load="/ashapura-mis-demo/dispatcher/p/masters/routes/09cec2a9-2f38-4881-9dba-ada1fb84ebfd/stops/" data-fill='{"_route":"Route B (demo)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-ordered"></use></svg>Stops</button>
-      <button type="button" class="btn btn-ghost btn-sm" aria-label="Copy route RB" data-open="dlg-copy" data-fill='{"route_id":"09cec2a9-2f38-4881-9dba-ada1fb84ebfd","code":"RB-2","name":"Route B (demo) (copy)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#copy"></use></svg></button>
+      <button type="button" class="btn btn-secondary btn-sm" data-open="dlg-stops" data-load="/ashapura-mis-demo/dispatcher/p/masters/routes/7c36a35b-c32e-42ae-aab8-7cee8f10de14/stops/" data-fill='{"_route":"Route B (demo)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-ordered"></use></svg>Stops</button>
+      <button type="button" class="btn btn-ghost btn-sm" aria-label="Copy route RB" data-open="dlg-copy" data-fill='{"route_id":"7c36a35b-c32e-42ae-aab8-7cee8f10de14","code":"RB-2","name":"Route B (demo) (copy)"}'><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#copy"></use></svg></button>
     </span></td>
   </tr></tbody>
 </table></div>
@@ -138,7 +140,7 @@
       <div class="field">
       
         <label class="label" for="mf-start_plant">Starting plant</label>
-        <select id="mf-start_plant" name="start_plant" class="input" data-keep><option value="">None</option><option value="f2b48a6f-241d-402e-9e5a-7c7738f9ea36">PLANT1 · Main Plant (demo)</option></select>
+        <select id="mf-start_plant" name="start_plant" class="input" data-keep><option value="">None</option><option value="51ac5e79-d76e-4ba4-b72e-58aafd41555d">PLANT1 · Main Plant (demo)</option></select>
         
         
       
@@ -164,7 +166,7 @@
       <div class="field">
       
         <label class="label" for="mf-default_vehicle">Default vehicle</label>
-        <select id="mf-default_vehicle" name="default_vehicle" class="input" data-keep><option value="">None</option><option value="61f7029f-89e7-464f-a4ce-8e5b9ae771ef">V01 · Vehicle 01</option><option value="218304d1-c3f4-45f4-a714-54a061782b38">V02 · Vehicle 02</option></select>
+        <select id="mf-default_vehicle" name="default_vehicle" class="input" data-keep><option value="">None</option><option value="ab3275c6-826d-4d6a-a621-4c58ec569e52">V01 · Vehicle 01</option><option value="d6dcdc31-3858-458c-92ec-6065f464aa77">V02 · Vehicle 02</option></select>
         
         
       
@@ -173,7 +175,7 @@
       <div class="field">
       
         <label class="label" for="mf-default_driver">Default driver</label>
-        <select id="mf-default_driver" name="default_driver" class="input" data-keep><option value="">None</option><option value="8db884ba-5221-42e3-8108-e9a7f5d9d81d">D01 · Demo Driver One</option><option value="b3214773-ed66-4405-a581-eaa1f5ed8896">D02 · Demo Driver Two</option></select>
+        <select id="mf-default_driver" name="default_driver" class="input" data-keep><option value="">None</option><option value="ea0f92e5-ca34-4bbd-b3af-c7646427a043">D01 · Demo Driver One</option><option value="6674e6e4-bba3-4dbc-b80b-0b1ce9dbd6bf">D02 · Demo Driver Two</option></select>
         
         
       
