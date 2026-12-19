@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="plant"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/reviews"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>Reconciliation & Reviews · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/plant/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/live.js" defer></script><script src="/ashapura-mis-demo/static/js/table.js" defer></script>
+</head>
+<body class=""><div class="preview-bar">Preview with invented demo data. Signed in as <b>Plant operator</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3">Skip to content</a>
+<div class="flex min-h-dvh">
+  <aside class="no-print sticky top-0 hidden h-dvh w-64 shrink-0 flex-col bg-navy lg:flex" data-sidebar>
+    <div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+
+    <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li><li><a href="/ashapura-mis-demo/plant/p/reviews/" class="nav-link" title="Reconciliation &amp; Reviews" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-check"></use></svg><span class="truncate" data-hide-collapsed>Reconciliation &amp; Reviews</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/customers/" class="nav-link" title="Customer Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
+</nav>
+
+    <div class="border-t border-white/10 p-3">
+      <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
+    </div>
+  </aside>
+  <div id="drawer" class="fixed inset-0 z-40 lg:hidden" hidden>
+    <button type="button" class="absolute inset-0 bg-navy/50" aria-label="Close menu" data-drawer-close></button>
+    <aside class="absolute inset-y-0 left-0 flex w-72 flex-col bg-navy">
+      <div class="flex items-center justify-between pr-2"><div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+<button type="button" class="rounded-lg p-2 text-white" aria-label="Close menu" data-drawer-close><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+      <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li><li><a href="/ashapura-mis-demo/plant/p/reviews/" class="nav-link" title="Reconciliation &amp; Reviews" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-check"></use></svg><span class="truncate" data-hide-collapsed>Reconciliation &amp; Reviews</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/customers/" class="nav-link" title="Customer Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/plant/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/plant/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div>
+</nav>
+
+    </aside>
+  </div>
+  <div class="flex min-w-0 flex-1 flex-col">
+    <header class="no-print sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-line bg-white/95 px-4 backdrop-blur">
+      <button type="button" class="rounded-lg p-2 lg:hidden" aria-label="Open menu" data-drawer-open><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg></button>
+      <div class="truncate text-sm font-semibold text-navy lg:hidden">Ashapura Enterprise</div>
+      <div class="ml-auto flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-warning" role="status" aria-live="polite" data-net>
+  <span data-net-on><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi"></use></svg></span><span data-net-off hidden><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi-off"></use></svg></span><span data-net-text>Connecting…</span>
+</span>
+
+        <a href="/ashapura-mis-demo/not-in-preview.html" class="hidden items-center gap-2 rounded-lg px-2 py-1 text-sm hover:bg-bg sm:flex">
+          <span class="grid h-8 w-8 place-items-center rounded-full bg-blue-50 font-bold text-blue">D</span>
+          <span class="leading-tight"><span class="block font-semibold">Demo Plant Operator</span><span class="block text-xs text-muted">Plant operator</span></span>
+        </a>
+        <form method="post" action="/logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium text-muted hover:bg-bg" aria-label="Sign out"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg><span class="hidden sm:inline">Sign out</span></button></form>
+      </div>
+    </header>
+    <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
+      <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
+      
+<div class="page-h"><div><h1 class="page-t">Reconciliation &amp; Reviews</h1><p class="page-s">Everything waiting for a decision. Every decision needs a note and is kept in the audit log.</p></div></div>
+<div id="page" hx-get="/ashapura-mis-demo/plant/p/reviews/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
+
+<div class="tabs no-print" role="tablist" data-tabs="review-panels">
+  <button type="button" role="tab" class="tab" data-tab="reconciliations" aria-selected="true">Reconciliations</button>
+  <button type="button" role="tab" class="tab" data-tab="discrepancies">Discrepancies</button>
+  <button type="button" role="tab" class="tab" data-tab="corrections">Corrections</button>
+  <button type="button" role="tab" class="tab" data-tab="issues">Issues</button>
+  <button type="button" role="tab" class="tab" data-tab="expenses">Expenses</button>
+  <button type="button" role="tab" class="tab" data-tab="digital">Digital payments<span class="tab-count">1</span></button>
+  <button type="button" role="tab" class="tab" data-tab="sync">Offline rejections</button>
+</div>
+<div id="review-panels">
+<section data-panel="reconciliations">
+  <div class="tbl-wrap"><table class="tbl" data-table data-search>
+    <thead><tr><th>Ref</th><th>Vehicle</th><th>Driver</th><th>Type</th><th class="r">Water diff.</th><th class="r">Cash diff.</th><th>Sent</th><th>Status</th></tr></thead>
+    <tbody><tr class="clickable" data-open="dlg-rec-1bc7131b-37eb-4bd1-82a5-fb83bd438663" tabindex="0">
+      <td data-label="Ref">RN-261218-0002</td><td data-label="Vehicle">V02</td><td data-label="Driver" class="hide-m">Demo Driver Two</td>
+      <td data-label="Type" class="hide-m">End of day</td>
+      <td data-label="Water diff." class="r" data-v="0.00">0 L</td>
+      <td data-label="Cash diff." class="r" data-v="0.00">Rs. 0</td>
+      <td data-label="Sent" class="hide-m" data-v="2026-12-18T13:21:38.136822+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr><tr class="clickable" data-open="dlg-rec-e22955b0-488b-4e31-820c-e91ad6e9c75c" tabindex="0">
+      <td data-label="Ref">RN-261218-0001</td><td data-label="Vehicle">V01</td><td data-label="Driver" class="hide-m">Demo Driver One</td>
+      <td data-label="Type" class="hide-m">End of day</td>
+      <td data-label="Water diff." class="r" data-v="0.00">0 L</td>
+      <td data-label="Cash diff." class="r" data-v="0.00">Rs. 0</td>
+      <td data-label="Sent" class="hide-m" data-v="2026-12-18T13:21:38.065251+05:30">just now</td><td data-label="Status"><span class="badge badge-good">Closed</span></td></tr></tbody>
+  </table></div>
+</section>
+<section data-panel="discrepancies" hidden>
+  <div class="empty">No open discrepancies.</div>
+</section>
+<section data-panel="corrections" hidden>
+  <div class="empty">No correction requests.</div>
+</section>
+<section data-panel="issues" hidden>
+  <div class="empty">No open issues.</div>
+</section>
+<section data-panel="expenses" hidden>
+  <div class="empty">No expenses waiting.</div>
+</section>
+<section data-panel="digital" hidden>
+  
+  <div class="tbl-wrap"><table class="tbl" data-table>
+    <thead><tr><th>Receipt</th><th>Method</th><th>From</th><th>Vehicle</th><th>Reference</th><th class="r">Amount</th><th>When</th></tr></thead>
+    <tbody><tr class="clickable">
+      <td data-label="Receipt">RC-261218-0002</td><td data-label="Method">UPI</td><td data-label="From">Customer B (demo)</td>
+      <td data-label="Vehicle" class="hide-m">V01</td><td data-label="Reference" class="hide-m">UPI-DEMO-0001</td>
+      <td data-label="Amount" class="r" data-v="2000.00">Rs. 2,000</td><td data-label="When" class="hide-m" data-v="2026-12-18T13:21:37.964119+05:30">just now</td></tr></tbody>
+  </table></div>
+</section>
+<section data-panel="sync" hidden>
+  <div class="empty">No rejected offline entries.</div>
+</section>
+</div>
+
+
+<dialog id="dlg-rec-1bc7131b-37eb-4bd1-82a5-fb83bd438663" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">RN-261218-0002 · V02 · Demo Driver Two</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b grid gap-5 md:grid-cols-2">
+    
+    <div><h3 class="mb-1 font-bold text-teal">Water</h3><dl class="kv">
+      <div><dt>Opening</dt><dd class="">0 L</dd></div>
+<div><dt>Issued by plant</dt><dd class="">8,000 L</dd></div>
+
+      <div><dt>Additional</dt><dd class="">0 L</dd></div>
+<div><dt>To customers</dt><dd class="">−4,000 L</dd></div>
+
+      <div><dt>To ATMs</dt><dd class="">−2,000 L</dd></div>
+<div><dt>Returned earlier</dt><dd class="">0 L</dd></div>
+
+      <div><dt>Approved loss</dt><dd class="">0 L</dd></div>
+<div><dt>Expected</dt><dd class="text-lg text-navy">2,000 L</dd></div>
+
+      <div><dt>Measured</dt><dd class="">2,000 L</dd></div>
+<div><dt>Difference</dt><dd class="text-success">0 L</dd></div>
+
+      <div><dt>Sent to plant</dt><dd class="">2,000 L</dd></div>
+<div><dt>Received by plant</dt><dd class="">2,000 L</dd></div>
+
+      <div><dt>Carried forward</dt><dd class="">0 L</dd></div>
+</dl></div>
+    <div><h3 class="mb-1 font-bold text-success">Cash</h3><dl class="kv">
+      <div><dt>Opening</dt><dd class="">Rs. 0</dd></div>
+<div><dt>Customer cash</dt><dd class="">Rs. 3,000</dd></div>
+
+      <div><dt>Old credit recovered</dt><dd class="">Rs. 0</dd></div>
+<div><dt>ATM cash</dt><dd class="">Rs. 1,500</dd></div>
+
+      <div><dt>Handed over earlier</dt><dd class="">Rs. 0</dd></div>
+<div><dt>Expenses</dt><dd class="">Rs. 0</dd></div>
+
+      <div><dt>Expected</dt><dd class="text-lg text-navy">Rs. 4,500</dd></div>
+<div><dt>Counted</dt><dd class="">Rs. 4,500</dd></div>
+
+      <div><dt>Difference</dt><dd class="text-success">Rs. 0</dd></div>
+
+      <div><dt>Sent to plant</dt><dd class="">Rs. 4,500</dd></div>
+<div><dt>Received</dt><dd class="">Rs. 4,500</dd></div>
+
+      <div><dt>Carried forward</dt><dd class="">Rs. 0</dd></div>
+</dl></div>
+    
+    
+    
+  </div>
+  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/1bc7131b-37eb-4bd1-82a5-fb83bd438663/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
+  </div>
+</dialog>
+
+<dialog id="dlg-rec-e22955b0-488b-4e31-820c-e91ad6e9c75c" class="dlg dlg-wide">
+  <div class="dlg-h"><h2 class="dlg-t">RN-261218-0001 · V01 · Demo Driver One</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b grid gap-5 md:grid-cols-2">
+    
+    <div><h3 class="mb-1 font-bold text-teal">Water</h3><dl class="kv">
+      <div><dt>Opening</dt><dd class="">0 L</dd></div>
+<div><dt>Issued by plant</dt><dd class="">10,000 L</dd></div>
+
+      <div><dt>Additional</dt><dd class="">0 L</dd></div>
+<div><dt>To customers</dt><dd class="">−4,000 L</dd></div>
+
+      <div><dt>To ATMs</dt><dd class="">−3,000 L</dd></div>
+<div><dt>Returned earlier</dt><dd class="">0 L</dd></div>
+
+      <div><dt>Approved loss</dt><dd class="">0 L</dd></div>
+<div><dt>Expected</dt><dd class="text-lg text-navy">3,000 L</dd></div>
+
+      <div><dt>Measured</dt><dd class="">3,000 L</dd></div>
+<div><dt>Difference</dt><dd class="text-success">0 L</dd></div>
+
+      <div><dt>Sent to plant</dt><dd class="">3,000 L</dd></div>
+<div><dt>Received by plant</dt><dd class="">3,000 L</dd></div>
+
+      <div><dt>Carried forward</dt><dd class="">0 L</dd></div>
+</dl></div>
+    <div><h3 class="mb-1 font-bold text-success">Cash</h3><dl class="kv">
+      <div><dt>Opening</dt><dd class="">Rs. 0</dd></div>
+<div><dt>Customer cash</dt><dd class="">Rs. 1,500</dd></div>
+
+      <div><dt>Old credit recovered</dt><dd class="">Rs. 0</dd></div>
+<div><dt>ATM cash</dt><dd class="">Rs. 2,000</dd></div>
+
+      <div><dt>Handed over earlier</dt><dd class="">Rs. 0</dd></div>
+<div><dt>Expenses</dt><dd class="">Rs. 0</dd></div>
+
+      <div><dt>Expected</dt><dd class="text-lg text-navy">Rs. 3,500</dd></div>
+<div><dt>Counted</dt><dd class="">Rs. 3,500</dd></div>
+
+      <div><dt>Difference</dt><dd class="text-success">Rs. 0</dd></div>
+
+      <div><dt>Sent to plant</dt><dd class="">Rs. 3,500</dd></div>
+<div><dt>Received</dt><dd class="">Rs. 3,500</dd></div>
+
+      <div><dt>Carried forward</dt><dd class="">Rs. 0</dd></div>
+</dl></div>
+    
+    
+    
+  </div>
+  <div class="dlg-f"><a class="btn btn-secondary" href="/ashapura-mis-demo/plant/p/reconciliation/e22955b0-488b-4e31-820c-e91ad6e9c75c/receipt/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#printer"></use></svg>Receipt</a>
+  </div>
+</dialog>
+
+</div>
+
+    </main>
+    
+    <nav aria-label="Quick" class="no-print fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <a href="/ashapura-mis-demo/plant/p/plant/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg>Plant</a><a href="/ashapura-mis-demo/plant/p/reviews/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-blue"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bell"></use></svg>Alerts</a>
+      <button type="button" data-drawer-open class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg>More</button>
+    </nav>
+    
+  </div>
+</div>
+
+<dialog id="dlg-rec-cancel" class="dlg"><form data-cmd="cancel_reconciliation" data-ok="Handover cancelled; balances returned to the vehicle" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t">Cancel <span data-text="_ref"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="session_id"><input type="hidden" name="_ref">
+    <p class="text-sm text-muted">Water and cash in transit go back to the vehicle. Only possible before anything is received.</p>
+    <div class="field"><label class="label" for="rcn-r">Reason</label><textarea id="rcn-r" name="reason" class="input" rows="3" required maxlength="500"></textarea></div></div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Back</button><button class="btn btn-danger">Cancel handover</button></div>
+</form></dialog>
+
+<dialog id="dlg-disc" class="dlg"><form data-cmd="decide_discrepancy" data-ok="Decision recorded" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"> <span data-text="_title"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="discrepancy_id">
+    <dl class="kv"><div><dt>Vehicle</dt><dd data-text="_vehicle"></dd></div><div><dt>Expected</dt><dd data-text="_expected"></dd></div><div><dt>Actual</dt><dd data-text="_actual"></dd></div>
+      <div><dt>Difference</dt><dd class="text-error" data-text="_diff"></dd></div><div><dt>Raised by</dt><dd data-text="_raised_by"></dd></div><div><dt>Reconciliation</dt><dd data-text="_session"></dd></div></dl>
+    <div class="notice notice-info" data-show-if="_reason" hidden><span data-text="_reason"></span></div>
+    <p class="text-sm text-muted" data-show-if="_wv" hidden>Approving books the difference as a water loss (shortage) or an adjustment (excess) on the vehicle. Rejecting leaves the vehicle accountable.</p>
+    <p class="text-sm text-muted" data-show-if="_cv" hidden>Approving books the difference to Cash Over/Short. Rejecting keeps the driver accountable for it.</p>
+    <div class="field" data-show-if="_load" hidden><label class="label" for="dd-res">If approved</label><select id="dd-res" name="resolution" class="input"><option value="correct_load">The plant issued the wrong quantity: correct plant and vehicle stock</option><option value="record_loss">Water was lost while loading: record a loss (only when the driver received less)</option></select></div>
+    <div class="field"><label class="label" for="dd-note">Decision note (required)</label><textarea id="dd-note" name="note" class="input" rows="3" maxlength="300" required></textarea></div>
+
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button>
+    <span class="contents" data-show-if="_normal"><button class="btn btn-secondary" name="decision" value="reject">Reject</button><button class="btn btn-success" name="decision" value="approve">Approve</button></span>
+    <span class="contents" data-show-if="_transit" hidden><button class="btn btn-secondary" name="decision" value="reject">Driver is accountable</button><button class="btn btn-danger" name="decision" value="approve">Write off as loss</button></span></div>
+</form></dialog>
+
+<dialog id="dlg-corr" class="dlg"><form data-cmd="decide_correction" data-ok="Decision recorded" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"> <span data-text="_title"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="correction_id">
+    <dl class="kv"><div><dt>Customer</dt><dd data-text="_customer"></dd></div><div><dt>Recorded</dt><dd data-text="_current" data-fmt="l"></dd></div><div><dt>Proposed</dt><dd class="text-lg text-navy" data-text="_new" data-fmt="l"></dd></div><div><dt>Requested by</dt><dd data-text="_requested_by"></dd></div></dl>
+    <div class="notice notice-info"><span data-text="_reason"></span></div>
+    <p class="text-sm text-muted">The original delivery is never edited. Approval posts a linked adjustment to water, sale and the customer's balance.</p>
+    <div class="field"><label class="label" for="dc-note">Decision note (required)</label><textarea id="dc-note" name="note" class="input" rows="3" maxlength="300" required></textarea></div>
+
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-secondary" name="decision" value="reject">Reject</button><button class="btn btn-success" name="decision" value="approve">Approve correction</button></div>
+</form></dialog>
+
+<dialog id="dlg-issue" class="dlg"><form data-cmd="decide_issue" data-ok="Decision recorded" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"> <span data-text="_title"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="issue_id">
+    <div class="notice notice-info"><span data-text="_description"></span></div>
+    <p class="text-sm" data-show-if="_has_qty" hidden>Litres reported lost: <b data-text="_qty" data-fmt="l"></b></p>
+    <div class="field"><label class="label" for="di-note">Decision note (required)</label><textarea id="di-note" name="note" class="input" rows="3" maxlength="300" required></textarea></div>
+
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-secondary" name="decision" value="noted">Noted</button><button class="btn btn-secondary" name="decision" value="reject">Reject loss</button><span class="contents" data-show-if="_has_qty" hidden><button class="btn btn-danger" name="decision" value="approve">Approve loss</button></span></div>
+</form></dialog>
+
+<dialog id="dlg-exp" class="dlg"><form data-cmd="decide_expense" data-ok="Decision recorded" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"> <span data-text="_title"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="expense_id">
+    <dl class="kv"><div><dt>Category</dt><dd data-text="_category"></dd></div><div><dt>Amount</dt><dd class="text-lg text-navy" data-text="_amount" data-fmt="rs"></dd></div><div><dt>Paid from</dt><dd data-text="_paid_from"></dd></div>
+      <div><dt>Vehicle</dt><dd data-text="_vehicle"></dd></div><div><dt>Description</dt><dd data-text="_description"></dd></div><div><dt>Recorded by</dt><dd data-text="_recorded_by"></dd></div></dl>
+    <div class="notice notice-warn" data-show-if="_mine" hidden>You recorded this expense; another approver must decide it.</div>
+    <div class="field"><label class="label" for="de-note">Decision note (required)</label><textarea id="de-note" name="note" class="input" rows="3" maxlength="300" required></textarea></div>
+
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-secondary" name="decision" value="reject">Reject</button><button class="btn btn-success" name="decision" value="approve">Approve</button></div>
+</form></dialog>
+
+<dialog id="dlg-dig" class="dlg"><form data-cmd="verify_digital_receipt" data-ok="Decision recorded" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"> <span data-text="_title"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="receipt_id">
+    <div class="field"><label class="label" for="dg-b">Received in bank account</label><select id="dg-b" name="bank_account_id" class="input"><option value="">No bank accounts: add one in Bank Accounts</option></select></div>
+    <dl class="kv"><div><dt>From</dt><dd data-text="_from"></dd></div><div><dt>Amount</dt><dd class="text-lg text-navy" data-text="_amount" data-fmt="rs"></dd></div><div><dt>Method</dt><dd data-text="_method"></dd></div>
+      <div><dt>Reference</dt><dd data-text="_reference"></dd></div><div><dt>Vehicle</dt><dd data-text="_vehicle"></dd></div></dl>
+    <p class="text-sm text-muted">Rejecting needs a note and puts the amount back on the customer's balance.</p>
+    <div class="field"><label class="label" for="dg-note">Note</label><textarea id="dg-note" name="note" class="input" rows="3" maxlength="300"></textarea></div>
+
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-danger" name="decision" value="reject">Not received</button><button class="btn btn-success" name="decision" value="verify">Received in bank</button></div>
+</form></dialog>
+
+<dialog id="dlg-sync" class="dlg"><form data-post="/api/sync" data-method="PATCH" data-ok="Marked as reviewed" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t">Mark offline entry as reviewed</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+
+  <div class="dlg-b"><div class="notice notice-bad" data-error role="alert" hidden></div>
+<input type="hidden" name="event_id">
+    <div class="field"><label class="label" for="sy-n">Note for the record (what was done about it)</label><textarea id="sy-n" name="note" class="input" rows="3" required maxlength="300"></textarea></div></div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary">Mark reviewed</button></div>
+</form></dialog>
+
+<dialog id="dlg-reauth" class="dlg" aria-labelledby="dlg-reauth-t">
+  <form data-reauth class="contents">
+    <div class="dlg-h"><h2 id="dlg-reauth-t" class="dlg-t">Confirm your password</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+    <div class="dlg-b"><p class="text-sm text-muted">Sensitive changes need your password again (valid for 10 minutes).</p>
+      <div class="field"><label class="label" for="reauth-pw">Password</label><input id="reauth-pw" name="password" type="password" class="input" autocomplete="current-password" required></div>
+      <p class="text-sm font-medium text-error" data-error role="alert" hidden></p></div>
+    <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary">Confirm</button></div>
+  </form>
+</dialog>
+
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="owner"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/masters/customers"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>Customer Master · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/owner/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/live.js" defer></script><script src="/ashapura-mis-demo/static/js/table.js" defer></script>
+</head>
+<body class=""><div class="preview-bar">Preview with invented demo data. Signed in as <b>Owner</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3">Skip to content</a>
+<div class="flex min-h-dvh">
+  <aside class="no-print sticky top-0 hidden h-dvh w-64 shrink-0 flex-col bg-navy lg:flex" data-sidebar>
+    <div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+
+    <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/dashboard/" class="nav-link" title="Dashboard"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#gauge"></use></svg><span class="truncate" data-hide-collapsed>Dashboard</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/vehicles/" class="nav-link" title="Live Vehicles"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg><span class="truncate" data-hide-collapsed>Live Vehicles</span></a></li><li><a href="/ashapura-mis-demo/owner/p/trips/" class="nav-link" title="Trip Management"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#route"></use></svg><span class="truncate" data-hide-collapsed>Trip Management</span></a></li><li><a href="/ashapura-mis-demo/owner/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li><li><a href="/ashapura-mis-demo/owner/p/reviews/" class="nav-link" title="Reconciliation &amp; Reviews"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-check"></use></svg><span class="truncate" data-hide-collapsed>Reconciliation &amp; Reviews</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Finance</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/finance/" class="nav-link" title="Collections &amp; Credit"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#indian-rupee"></use></svg><span class="truncate" data-hide-collapsed>Collections &amp; Credit</span></a></li><li><a href="/ashapura-mis-demo/owner/p/finance/expenses/" class="nav-link" title="Expenses &amp; Cash"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#receipt"></use></svg><span class="truncate" data-hide-collapsed>Expenses &amp; Cash</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/customers/" class="nav-link" title="Customer Master" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/reports/daily/" class="nav-link" title="Daily Summary"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#layers"></use></svg><span class="truncate" data-hide-collapsed>Daily Summary</span></a></li><li><a href="/ashapura-mis-demo/owner/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Administration</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/admin/users/" class="nav-link" title="Users &amp; Permissions"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Users &amp; Permissions</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/audit/" class="nav-link" title="Audit Logs"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#history"></use></svg><span class="truncate" data-hide-collapsed>Audit Logs</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/settings/" class="nav-link" title="Settings"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#settings"></use></svg><span class="truncate" data-hide-collapsed>Settings</span></a></li></ul></div>
+</nav>
+
+    <div class="border-t border-white/10 p-3">
+      <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
+    </div>
+  </aside>
+  <div id="drawer" class="fixed inset-0 z-40 lg:hidden" hidden>
+    <button type="button" class="absolute inset-0 bg-navy/50" aria-label="Close menu" data-drawer-close></button>
+    <aside class="absolute inset-y-0 left-0 flex w-72 flex-col bg-navy">
+      <div class="flex items-center justify-between pr-2"><div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+<button type="button" class="rounded-lg p-2 text-white" aria-label="Close menu" data-drawer-close><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+      <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/dashboard/" class="nav-link" title="Dashboard"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#gauge"></use></svg><span class="truncate" data-hide-collapsed>Dashboard</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/vehicles/" class="nav-link" title="Live Vehicles"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg><span class="truncate" data-hide-collapsed>Live Vehicles</span></a></li><li><a href="/ashapura-mis-demo/owner/p/trips/" class="nav-link" title="Trip Management"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#route"></use></svg><span class="truncate" data-hide-collapsed>Trip Management</span></a></li><li><a href="/ashapura-mis-demo/owner/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li><li><a href="/ashapura-mis-demo/owner/p/reviews/" class="nav-link" title="Reconciliation &amp; Reviews"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-check"></use></svg><span class="truncate" data-hide-collapsed>Reconciliation &amp; Reviews</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Finance</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/finance/" class="nav-link" title="Collections &amp; Credit"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#indian-rupee"></use></svg><span class="truncate" data-hide-collapsed>Collections &amp; Credit</span></a></li><li><a href="/ashapura-mis-demo/owner/p/finance/expenses/" class="nav-link" title="Expenses &amp; Cash"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#receipt"></use></svg><span class="truncate" data-hide-collapsed>Expenses &amp; Cash</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/customers/" class="nav-link" title="Customer Master" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/owner/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/reports/daily/" class="nav-link" title="Daily Summary"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#layers"></use></svg><span class="truncate" data-hide-collapsed>Daily Summary</span></a></li><li><a href="/ashapura-mis-demo/owner/p/reports/" class="nav-link" title="Reports &amp; Export"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Administration</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/owner/p/admin/users/" class="nav-link" title="Users &amp; Permissions"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Users &amp; Permissions</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/audit/" class="nav-link" title="Audit Logs"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#history"></use></svg><span class="truncate" data-hide-collapsed>Audit Logs</span></a></li><li><a href="/ashapura-mis-demo/owner/p/admin/settings/" class="nav-link" title="Settings"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#settings"></use></svg><span class="truncate" data-hide-collapsed>Settings</span></a></li></ul></div>
+</nav>
+
+    </aside>
+  </div>
+  <div class="flex min-w-0 flex-1 flex-col">
+    <header class="no-print sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-line bg-white/95 px-4 backdrop-blur">
+      <button type="button" class="rounded-lg p-2 lg:hidden" aria-label="Open menu" data-drawer-open><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg></button>
+      <div class="truncate text-sm font-semibold text-navy lg:hidden">Ashapura Enterprise</div>
+      <div class="ml-auto flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-warning" role="status" aria-live="polite" data-net>
+  <span data-net-on><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi"></use></svg></span><span data-net-off hidden><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi-off"></use></svg></span><span data-net-text>Connecting…</span>
+</span>
+
+        <a href="/ashapura-mis-demo/not-in-preview.html" class="hidden items-center gap-2 rounded-lg px-2 py-1 text-sm hover:bg-bg sm:flex">
+          <span class="grid h-8 w-8 place-items-center rounded-full bg-blue-50 font-bold text-blue">D</span>
+          <span class="leading-tight"><span class="block font-semibold">Demo Owner</span><span class="block text-xs text-muted">Owner</span></span>
+        </a>
+        <form method="post" action="/logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium text-muted hover:bg-bg" aria-label="Sign out"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg><span class="hidden sm:inline">Sign out</span></button></form>
+      </div>
+    </header>
+    <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
+      <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
+      
+<div class="page-h"><div><h1 class="page-t">Customer Master</h1><p class="page-s">Records are never deleted: mark them inactive instead. Every change is audited.</p></div>
+  <div class="no-print flex flex-wrap items-center gap-3">
+    <form method="get" class="flex items-center gap-2"><input id="m-inactive" type="checkbox" name="inactive" value="1" class="h-5 w-5 accent-navy"  data-autosubmit><label for="m-inactive" class="text-sm">Show inactive</label></form>
+    <button type="button" class="btn btn-primary" data-open="dlg-master" data-fill='{"id":"","_mode":"New"}'><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#plus"></use></svg>Add customer</button>
+  </div></div>
+<div id="page" hx-get="/ashapura-mis-demo/owner/p/masters/customers/" hx-trigger="ams:refresh from:body" hx-select="#page" hx-swap="outerHTML" hx-sync="this:replace">
+
+
+
+<div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching records.">
+  <thead><tr><th>Customer ID</th><th>Customer name</th><th>Contact number</th><th>Assigned route</th><th>Credit allowed</th><th class="r">Credit limit (Rs.)</th><th>Status</th></tr></thead>
+  <tbody><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;745189dc-8ef0-461e-a812-e4d1d63393f1&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-A&quot;, &quot;name&quot;: &quot;Customer A (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer A (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.03&quot;, &quot;lng&quot;: &quot;72.58&quot;, &quot;route&quot;: &quot;fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;1.00&quot;, &quot;pricing_unit&quot;: &quot;litre&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: true, &quot;credit_limit&quot;: &quot;5000.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-A">C-A</td><td data-label="Customer name" class="" data-v="Customer A (demo)">Customer A (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9">RA · Route A (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="True">Yes</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="5000.00">Rs. 5,000</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;3483fbe9-e721-42c8-a79d-5c236e00ce0b&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-B&quot;, &quot;name&quot;: &quot;Customer B (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer B (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.04&quot;, &quot;lng&quot;: &quot;72.57&quot;, &quot;route&quot;: &quot;fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;1.00&quot;, &quot;pricing_unit&quot;: &quot;litre&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: true, &quot;credit_limit&quot;: &quot;2000.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-B">C-B</td><td data-label="Customer name" class="" data-v="Customer B (demo)">Customer B (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9">RA · Route A (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="True">Yes</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="2000.00">Rs. 2,000</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;98683f78-2785-4142-8574-de8fd604d50b&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-C&quot;, &quot;name&quot;: &quot;Customer C (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer C (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.05&quot;, &quot;lng&quot;: &quot;72.56&quot;, &quot;route&quot;: &quot;fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;&quot;, &quot;pricing_unit&quot;: &quot;&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: false, &quot;credit_limit&quot;: &quot;0.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-C">C-C</td><td data-label="Customer name" class="" data-v="Customer C (demo)">Customer C (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9">RA · Route A (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="False">No</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="0.00">Rs. 0</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;5ccd3589-26c1-4d97-b9c0-17e93f2a089e&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-D&quot;, &quot;name&quot;: &quot;Customer D (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer D (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.06&quot;, &quot;lng&quot;: &quot;72.55&quot;, &quot;route&quot;: &quot;09cec2a9-2f38-4881-9dba-ada1fb84ebfd&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;1.00&quot;, &quot;pricing_unit&quot;: &quot;litre&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: true, &quot;credit_limit&quot;: &quot;3000.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-D">C-D</td><td data-label="Customer name" class="" data-v="Customer D (demo)">Customer D (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="09cec2a9-2f38-4881-9dba-ada1fb84ebfd">RB · Route B (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="True">Yes</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="3000.00">Rs. 3,000</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;34bcb282-ad93-4e4e-9437-f50a50de9a73&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-E&quot;, &quot;name&quot;: &quot;Customer E (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer E (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.07&quot;, &quot;lng&quot;: &quot;72.54&quot;, &quot;route&quot;: &quot;09cec2a9-2f38-4881-9dba-ada1fb84ebfd&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;1.00&quot;, &quot;pricing_unit&quot;: &quot;litre&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: false, &quot;credit_limit&quot;: &quot;0.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-E">C-E</td><td data-label="Customer name" class="" data-v="Customer E (demo)">Customer E (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="09cec2a9-2f38-4881-9dba-ada1fb84ebfd">RB · Route B (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="False">No</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="0.00">Rs. 0</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr><tr class="clickable" tabindex="0" data-open="dlg-master" data-fill="{&quot;id&quot;: &quot;ae37f251-d948-411c-b83c-381a3c0ae514&quot;, &quot;active&quot;: true, &quot;_mode&quot;: &quot;Edit&quot;, &quot;code&quot;: &quot;C-F&quot;, &quot;name&quot;: &quot;Customer F (demo)&quot;, &quot;customer_type&quot;: &quot;regular&quot;, &quot;phone&quot;: &quot;9000000100&quot;, &quot;address&quot;: &quot;Customer F (demo) street (demo)&quot;, &quot;lat&quot;: &quot;23.08&quot;, &quot;lng&quot;: &quot;72.53&quot;, &quot;route&quot;: &quot;09cec2a9-2f38-4881-9dba-ada1fb84ebfd&quot;, &quot;delivery_frequency&quot;: &quot;daily&quot;, &quot;rate_plan&quot;: &quot;4100828c-04c6-41a0-a27d-0a3f2f12f28c&quot;, &quot;rate&quot;: &quot;&quot;, &quot;pricing_unit&quot;: &quot;&quot;, &quot;container_size_l&quot;: &quot;&quot;, &quot;credit_allowed&quot;: true, &quot;credit_limit&quot;: &quot;1000.00&quot;, &quot;credit_terms_days&quot;: &quot;0&quot;, &quot;notes&quot;: &quot;&quot;}">
+    <td data-label="Customer ID" class="" data-v="C-F">C-F</td><td data-label="Customer name" class="" data-v="Customer F (demo)">Customer F (demo)</td><td data-label="Contact number" class="" data-v="9000000100">9000000100</td><td data-label="Assigned route" class="hide-m" data-v="09cec2a9-2f38-4881-9dba-ada1fb84ebfd">RB · Route B (demo)</td><td data-label="Credit allowed" class="hide-m" data-v="True">Yes</td><td data-label="Credit limit (Rs.)" class="r hide-m" data-v="1000.00">Rs. 1,000</td>
+    <td data-label="Status"><span class="badge badge-good">Active</span></td>
+    
+  </tr></tbody>
+</table></div>
+
+</div>
+
+    </main>
+    
+    <nav aria-label="Quick" class="no-print fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <a href="/ashapura-mis-demo/owner/p/dashboard/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#gauge"></use></svg>Overview</a><a href="/ashapura-mis-demo/owner/p/vehicles/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>Vehicles</a><a href="/ashapura-mis-demo/owner/p/finance/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#indian-rupee"></use></svg>Finance</a><a href="/ashapura-mis-demo/owner/p/reviews/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bell"></use></svg>Alerts</a>
+      <button type="button" data-drawer-open class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg>More</button>
+    </nav>
+    
+  </div>
+</div>
+
+
+<dialog id="dlg-master" class="dlg dlg-wide"><form data-post="/api/masters/customers" data-ok="Customer saved" class="contents">
+  <div class="dlg-h"><h2 class="dlg-t"><span data-text="_mode">Edit</span> customer</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b">
+    <div class="notice notice-bad" data-error role="alert" hidden></div>
+
+    <input type="hidden" name="id"><input type="hidden" name="_mode">
+    <div class="grid gap-4 md:grid-cols-2">
+    
+      <div class="field">
+      
+        <label class="label" for="mf-code">Customer ID <span class="text-error">*</span></label>
+        <input id="mf-code" name="code" class="input uppercase" type="text" maxlength="20" autocapitalize="characters" data-keep required>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-name">Customer name <span class="text-error">*</span></label>
+        <input id="mf-name" name="name" class="input" type="text" maxlength="200" data-keep required>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-customer_type">Customer type</label>
+        <select id="mf-customer_type" name="customer_type" class="input" data-keep><option value="">—</option><option value="regular">Regular</option><option value="commercial">Commercial</option><option value="residential">Residential</option><option value="institution">Institution</option><option value="event">Event</option><option value="other">Other</option></select>
+        
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-phone">Contact number</label>
+        <input id="mf-phone" name="phone" class="input" type="text" inputmode="tel" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field md:col-span-2">
+      
+        <label class="label" for="mf-address">Address</label>
+        <textarea id="mf-address" name="address" class="input" rows="3" maxlength="1000" data-keep></textarea>
+        
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-lat">Latitude</label>
+        <input id="mf-lat" name="lat" class="input num" type="text" inputmode="decimal" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-lng">Longitude</label>
+        <input id="mf-lng" name="lng" class="input num" type="text" inputmode="decimal" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-route">Assigned route</label>
+        <select id="mf-route" name="route" class="input" data-keep><option value="">None</option><option value="fc67e2e5-dbb3-4b4d-8892-ae6c9d1391b9">RA · Route A (demo)</option><option value="09cec2a9-2f38-4881-9dba-ada1fb84ebfd">RB · Route B (demo)</option></select>
+        
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-delivery_frequency">Delivery frequency</label>
+        <input id="mf-delivery_frequency" name="delivery_frequency" class="input" type="text" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-rate_plan">Rate plan</label>
+        <select id="mf-rate_plan" name="rate_plan" class="input" data-keep><option value="">None</option><option value="4100828c-04c6-41a0-a27d-0a3f2f12f28c">STD · Standard per litre</option></select>
+        
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-rate">Customer-specific rate (Rs.)</label>
+        <input id="mf-rate" name="rate" class="input num" type="text" inputmode="decimal" maxlength="200" data-keep>
+        <p class="help">Leave empty to use the rate plan.</p>
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-pricing_unit">Pricing unit for the specific rate</label>
+        <select id="mf-pricing_unit" name="pricing_unit" class="input" data-keep><option value="">—</option><option value="litre">Per litre</option><option value="kilolitre">Per 1,000 litres</option><option value="container">Per container</option><option value="delivery">Per delivery (fixed)</option></select>
+        
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-container_size_l">Container size (L)</label>
+        <input id="mf-container_size_l" name="container_size_l" class="input num" type="text" inputmode="numeric" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="flex min-h-11 items-center gap-3"><input type="checkbox" name="credit_allowed" class="h-5 w-5 accent-navy"> <span class="label mb-0">Credit allowed</span></label>
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-credit_limit">Credit limit (Rs.)</label>
+        <input id="mf-credit_limit" name="credit_limit" class="input num" type="text" inputmode="decimal" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field">
+      
+        <label class="label" for="mf-credit_terms_days">Credit terms (days)</label>
+        <input id="mf-credit_terms_days" name="credit_terms_days" class="input num" type="text" inputmode="numeric" maxlength="200" data-keep>
+        
+      
+      </div>
+    
+      <div class="field md:col-span-2">
+      
+        <label class="label" for="mf-notes">Notes</label>
+        <textarea id="mf-notes" name="notes" class="input" rows="3" maxlength="1000" data-keep></textarea>
+        
+        <p class="help">Opening credit is posted from Finance as an authorised transaction.</p>
+      
+      </div>
+    
+    </div>
+    <div class="mt-4" data-show-if="id" hidden><label class="flex min-h-11 items-center gap-3"><input type="checkbox" name="active" class="h-5 w-5 accent-navy" checked> <span class="text-sm">Active (inactive records stay in history but cannot be used for new entries)</span></label></div>
+  </div>
+  <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#pencil"></use></svg>Save</button></div>
+</form></dialog>
+
+
+
+<dialog id="dlg-reauth" class="dlg" aria-labelledby="dlg-reauth-t">
+  <form data-reauth class="contents">
+    <div class="dlg-h"><h2 id="dlg-reauth-t" class="dlg-t">Confirm your password</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+    <div class="dlg-b"><p class="text-sm text-muted">Sensitive changes need your password again (valid for 10 minutes).</p>
+      <div class="field"><label class="label" for="reauth-pw">Password</label><input id="reauth-pw" name="password" type="password" class="input" autocomplete="current-password" required></div>
+      <p class="text-sm font-medium text-error" data-error role="alert" hidden></p></div>
+    <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary">Confirm</button></div>
+  </form>
+</dialog>
+
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="driver2"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/driver/account"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>Password · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/driver2/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  
+</head>
+<body class="bg-bg"><div class="preview-bar">Preview with invented demo data. Signed in as <b>Driver (Gujarati)</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<div class="mx-auto min-h-dvh max-w-xl">
+  <header class="bg-navy px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] text-white">
+    <div class="flex items-center gap-2 font-bold"><svg class="h-5 w-5 text-[#5fd3d2]" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ASHAPURA ENTERPRISE</div>
+    <div class="mt-1 text-sm text-white/80">Demo Driver Two · driver2</div>
+  </header>
+  <main id="main" class="space-y-4 p-4">
+    <a href="/ashapura-mis-demo/driver2/p/driver/" class="inline-flex min-h-11 items-center gap-1 font-semibold text-blue"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-left"></use></svg>Back</a>
+    <section class="rounded-2xl bg-white p-4 shadow-sm"><h1 class="mb-3 text-xl font-bold text-navy">Change password</h1><form method="post" class="max-w-md space-y-4" autocomplete="off">
+  <input type="hidden" name="csrfmiddlewaretoken" value=""><input type="hidden" name="action" value="password">
+  
+  
+  <div class="field"><label class="label" for="pw-cur">Current password</label><input id="pw-cur" name="current" type="password" class="input" autocomplete="current-password" required></div>
+  <div class="field"><label class="label" for="pw-n1">New password</label><input id="pw-n1" name="new1" type="password" class="input" autocomplete="new-password" minlength="10" required><p class="help">At least 10 characters. Do not reuse your username.</p></div>
+  <div class="field"><label class="label" for="pw-n2">Repeat new password</label><input id="pw-n2" name="new2" type="password" class="input" autocomplete="new-password" minlength="10" required></div>
+  <button class="btn btn-primary">Change password</button>
+</form>
+</section>
+    <form method="post" action="/logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="btn btn-danger btn-lg w-full"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg>Sign out</button></form>
+  </main>
+</div>
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>

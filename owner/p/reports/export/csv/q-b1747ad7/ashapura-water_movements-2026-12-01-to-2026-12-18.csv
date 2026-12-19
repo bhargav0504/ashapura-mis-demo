@@ -1,0 +1,16 @@
+﻿at,ref,type,from,to,qty_l,note
+2026-12-18 13:21,OB-261218-0001,opening_balance,source,storage:TANK1,50000.00,Synthetic opening stock
+2026-12-18 13:21,LD-261218-0001,vehicle_load,storage:TANK1,vehicle:V01,10000.00,
+2026-12-18 13:21,LD-261218-0002,vehicle_load,storage:TANK1,vehicle:V02,8000.00,
+2026-12-18 13:21,DL-261218-0001,delivery,vehicle:V01,customer:C-A,2000.00,
+2026-12-18 13:21,AR-261218-0001,atm_refill,vehicle:V01,atm:ATM01,3000.00,
+2026-12-18 13:21,DL-261218-0002,delivery,vehicle:V01,customer:C-B,2000.00,
+2026-12-18 13:21,DL-261218-0003,delivery,vehicle:V02,customer:C-E,3000.00,
+2026-12-18 13:21,AR-261218-0002,atm_refill,vehicle:V02,atm:ATM03,2000.00,
+2026-12-18 13:21,DL-261218-0004,delivery,vehicle:V02,customer:C-D,1000.00,
+2026-12-18 13:21,RN-261218-0001,return_submitted,vehicle:V01,transit,3000.00,
+2026-12-18 13:21,RN-261218-0001,return_received,transit,storage:TANK1,3000.00,
+2026-12-18 13:21,RN-261218-0002,return_submitted,vehicle:V02,transit,2000.00,
+2026-12-18 13:21,RN-261218-0002,return_received,transit,storage:TANK1,2000.00,
+2026-12-18 13:21,LD-261218-0003,vehicle_load,storage:TANK1,vehicle:V01,6000.00,
+2026-12-18 13:21,DL-261218-0005,delivery,vehicle:V01,customer:C-A,1500.00,

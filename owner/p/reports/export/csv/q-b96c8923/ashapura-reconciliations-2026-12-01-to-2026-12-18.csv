@@ -1,0 +1,2 @@
+﻿ref,date,kind,status,vehicle,expected_water_l,measured_water_l,water_variance_l,expected_cash_rs,counted_cash_rs,cash_variance_rs,return_water_l,water_received_l,handover_cash_rs,cash_received_rs
+RN-261218-0002,2026-12-18,end_of_day,closed,V02,2000.00,2000.00,0.00,4500.00,4500.00,0.00,2000.00,2000.00,4500.00,4500.00

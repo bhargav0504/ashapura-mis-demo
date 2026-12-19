@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="dispatcher"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/reports"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>Reports & Export · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/dispatcher/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/live.js" defer></script><script src="/ashapura-mis-demo/static/js/table.js" defer></script>
+</head>
+<body class=""><div class="preview-bar">Preview with invented demo data. Signed in as <b>Dispatcher</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3">Skip to content</a>
+<div class="flex min-h-dvh">
+  <aside class="no-print sticky top-0 hidden h-dvh w-64 shrink-0 flex-col bg-navy lg:flex" data-sidebar>
+    <div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+
+    <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/vehicles/" class="nav-link" title="Live Vehicles"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg><span class="truncate" data-hide-collapsed>Live Vehicles</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/trips/" class="nav-link" title="Trip Management"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#route"></use></svg><span class="truncate" data-hide-collapsed>Trip Management</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/customers/" class="nav-link" title="Customer Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/reports/" class="nav-link" title="Reports &amp; Export" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Administration</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li></ul></div>
+</nav>
+
+    <div class="border-t border-white/10 p-3">
+      <button type="button" data-collapse class="flex min-h-10 w-full items-center gap-3 rounded-lg px-3 text-sm text-white/70 hover:bg-white/10" aria-label="Collapse menu"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#chevrons-left"></use></svg><span data-collapse-label>Collapse</span></button>
+    </div>
+  </aside>
+  <div id="drawer" class="fixed inset-0 z-40 lg:hidden" hidden>
+    <button type="button" class="absolute inset-0 bg-navy/50" aria-label="Close menu" data-drawer-close></button>
+    <aside class="absolute inset-y-0 left-0 flex w-72 flex-col bg-navy">
+      <div class="flex items-center justify-between pr-2"><div class="flex items-center gap-2.5 px-4 py-4"><div class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal text-white"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg></div><div class="leading-tight" data-hide-collapsed><div class="text-[15px] font-bold text-white">Ashapura</div><div class="text-[11px] text-white/60">Enterprise MIS 2.0</div></div></div>
+<button type="button" class="rounded-lg p-2 text-white" aria-label="Close menu" data-drawer-close><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+      <nav aria-label="Main" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 py-4">
+<div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Operations</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/vehicles/" class="nav-link" title="Live Vehicles"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg><span class="truncate" data-hide-collapsed>Live Vehicles</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/trips/" class="nav-link" title="Trip Management"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#route"></use></svg><span class="truncate" data-hide-collapsed>Trip Management</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/plant/" class="nav-link" title="Plant &amp; Loading"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg><span class="truncate" data-hide-collapsed>Plant &amp; Loading</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Masters</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/masters/vehicles/" class="nav-link" title="Vehicle Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#car"></use></svg><span class="truncate" data-hide-collapsed>Vehicle Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/drivers/" class="nav-link" title="Driver Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#user"></use></svg><span class="truncate" data-hide-collapsed>Driver Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/routes/" class="nav-link" title="Route Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map"></use></svg><span class="truncate" data-hide-collapsed>Route Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/storage_locations/" class="nav-link" title="Storage Locations"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#warehouse"></use></svg><span class="truncate" data-hide-collapsed>Storage Locations</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/customers/" class="nav-link" title="Customer Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#users"></use></svg><span class="truncate" data-hide-collapsed>Customer Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/water_atms/" class="nav-link" title="Water ATM Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg><span class="truncate" data-hide-collapsed>Water ATM Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/rate_plans/" class="nav-link" title="Rate Master"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#tags"></use></svg><span class="truncate" data-hide-collapsed>Rate Master</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/plants/" class="nav-link" title="Plants"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#building-2"></use></svg><span class="truncate" data-hide-collapsed>Plants</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/expense_categories/" class="nav-link" title="Expense Categories"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg><span class="truncate" data-hide-collapsed>Expense Categories</span></a></li><li><a href="/ashapura-mis-demo/dispatcher/p/masters/bank_accounts/" class="nav-link" title="Bank Accounts"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#landmark"></use></svg><span class="truncate" data-hide-collapsed>Bank Accounts</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Reports</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/reports/" class="nav-link" title="Reports &amp; Export" aria-current="page"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#bar-chart-3"></use></svg><span class="truncate" data-hide-collapsed>Reports &amp; Export</span></a></li></ul></div><div><div class="px-3 pb-1 text-[11px] font-bold tracking-wider text-white/50 uppercase" data-hide-collapsed>Administration</div>
+<ul class="space-y-0.5"><li><a href="/ashapura-mis-demo/dispatcher/p/admin/import/" class="nav-link" title="Excel Import"><svg class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#file-spreadsheet"></use></svg><span class="truncate" data-hide-collapsed>Excel Import</span></a></li></ul></div>
+</nav>
+
+    </aside>
+  </div>
+  <div class="flex min-w-0 flex-1 flex-col">
+    <header class="no-print sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-line bg-white/95 px-4 backdrop-blur">
+      <button type="button" class="rounded-lg p-2 lg:hidden" aria-label="Open menu" data-drawer-open><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg></button>
+      <div class="truncate text-sm font-semibold text-navy lg:hidden">Ashapura Enterprise</div>
+      <div class="ml-auto flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-warning" role="status" aria-live="polite" data-net>
+  <span data-net-on><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi"></use></svg></span><span data-net-off hidden><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wifi-off"></use></svg></span><span data-net-text>Connecting…</span>
+</span>
+
+        <a href="/ashapura-mis-demo/not-in-preview.html" class="hidden items-center gap-2 rounded-lg px-2 py-1 text-sm hover:bg-bg sm:flex">
+          <span class="grid h-8 w-8 place-items-center rounded-full bg-blue-50 font-bold text-blue">D</span>
+          <span class="leading-tight"><span class="block font-semibold">Demo Dispatcher</span><span class="block text-xs text-muted">Dispatcher</span></span>
+        </a>
+        <form method="post" action="/logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium text-muted hover:bg-bg" aria-label="Sign out"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg><span class="hidden sm:inline">Sign out</span></button></form>
+      </div>
+    </header>
+    <main id="main" class="mx-auto w-full max-w-[1500px] flex-1 px-4 pt-5 pb-24 lg:px-6 lg:pb-8">
+      <div id="stale" class="notice notice-warn mb-4 font-medium" role="status" hidden><svg class="h-5 w-5 shrink-0 text-warning" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg><span>Live updates have stopped. Figures may be out of date<span data-stale-at></span>.</span></div>
+      
+<div class="page-h"><div><h1 class="page-t">Reports &amp; Export</h1><p class="page-s">Every report is built from the transaction ledgers. Exports are logged in the audit trail.</p></div></div>
+<section class="card mb-4"><div class="card-b">
+  <form method="get" class="grid items-end gap-3 md:grid-cols-[2fr_1fr_1fr_1.5fr_auto]">
+    <input type="hidden" name="run" value="1">
+    <div class="field"><label class="label" for="r-kind">Report</label><select id="r-kind" name="kind" class="input"><option value="deliveries">Customer deliveries</option><option value="atm" selected>Water ATM refills &amp; collections</option><option value="vehicle_summary">Vehicle / trip summary</option><option value="water_movements">Water movement ledger</option></select></div>
+    <div class="field"><label class="label" for="r-from">From</label><input id="r-from" name="from" type="date" class="input" value="2026-12-01" max="2026-12-18"></div>
+    <div class="field"><label class="label" for="r-to">To</label><input id="r-to" name="to" type="date" class="input" value="2026-12-18" max="2026-12-18"></div>
+    <div class="field"><label class="label" for="r-veh">Vehicle</label><select id="r-veh" name="vehicle_id" class="input"><option value="">All vehicles</option><option value="61f7029f-89e7-464f-a4ce-8e5b9ae771ef" selected>V01 · Vehicle 01</option><option value="218304d1-c3f4-45f4-a714-54a061782b38">V02 · Vehicle 02</option></select><p class="help">Used by deliveries, collections, trips, water movements and reconciliations.</p></div>
+    <button class="btn btn-primary"><svg class="h-4 w-4" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#play"></use></svg>Show</button>
+  </form>
+  
+</div></section>
+
+
+  <div class="mb-3 flex flex-wrap gap-x-6 gap-y-1 text-sm"><span class="font-semibold">3 rows</span><span>Water (L): <b class="num">5,000 L</b></span><span>Collected (Rs.): <b class="num">Rs. 3,500</b></span></div>
+  
+  <div class="tbl-wrap"><table class="tbl" data-table data-search data-empty="No matching records.">
+    <thead><tr><th scope="col">Code</th><th scope="col">Name</th><th scope="col">Refills</th><th scope="col" class="r">Water (L)</th><th scope="col">Collections</th><th scope="col" class="r">Collected (Rs.)</th><th scope="col">Last refill at</th><th scope="col">Last collection at</th><th scope="col">Status</th></tr></thead>
+    <tbody><tr><td data-label="Code" data-v="ATM01">ATM01</td><td data-label="Name" data-v="Water ATM 01">Water ATM 01</td><td data-label="Refills" data-v="1">1</td><td data-label="Water (L)" data-v="3000.00" class="r">3,000 L</td><td data-label="Collections" data-v="1">1</td><td data-label="Collected (Rs.)" data-v="2000.00" class="r">Rs. 2,000</td><td data-label="Last refill at" data-v="2026-12-18T07:51:37.929779+00:00">18 dec, 1:21 pm</td><td data-label="Last collection at" data-v="2026-12-18T07:51:37.941313+00:00">18 dec, 1:21 pm</td><td data-label="Status" data-v="operational">operational</td></tr><tr><td data-label="Code" data-v="ATM02">ATM02</td><td data-label="Name" data-v="Water ATM 02">Water ATM 02</td><td data-label="Refills" data-v="0">0</td><td data-label="Water (L)" data-v="0.00" class="r">0 L</td><td data-label="Collections" data-v="0">0</td><td data-label="Collected (Rs.)" data-v="0.00" class="r">Rs. 0</td><td data-label="Last refill at" data-v="">—</td><td data-label="Last collection at" data-v="">—</td><td data-label="Status" data-v="operational">operational</td></tr><tr><td data-label="Code" data-v="ATM03">ATM03</td><td data-label="Name" data-v="Water ATM 03">Water ATM 03</td><td data-label="Refills" data-v="1">1</td><td data-label="Water (L)" data-v="2000.00" class="r">2,000 L</td><td data-label="Collections" data-v="1">1</td><td data-label="Collected (Rs.)" data-v="1500.00" class="r">Rs. 1,500</td><td data-label="Last refill at" data-v="2026-12-18T07:51:37.994714+00:00">18 dec, 1:21 pm</td><td data-label="Last collection at" data-v="2026-12-18T07:51:38.002947+00:00">18 dec, 1:21 pm</td><td data-label="Status" data-v="operational">operational</td></tr></tbody>
+  </table></div>
+  
+
+
+    </main>
+    
+    <nav aria-label="Quick" class="no-print fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <a href="/ashapura-mis-demo/dispatcher/p/vehicles/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>Vehicles</a><a href="/ashapura-mis-demo/dispatcher/p/plant/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#factory"></use></svg>Plant</a><a href="/ashapura-mis-demo/dispatcher/p/trips/" class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#route"></use></svg>Trips</a>
+      <button type="button" data-drawer-open class="flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-muted"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#menu"></use></svg>More</button>
+    </nav>
+    
+  </div>
+</div>
+
+<dialog id="dlg-reauth" class="dlg" aria-labelledby="dlg-reauth-t">
+  <form data-reauth class="contents">
+    <div class="dlg-h"><h2 id="dlg-reauth-t" class="dlg-t">Confirm your password</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Close" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+    <div class="dlg-b"><p class="text-sm text-muted">Sensitive changes need your password again (valid for 10 minutes).</p>
+      <div class="field"><label class="label" for="reauth-pw">Password</label><input id="reauth-pw" name="password" type="password" class="input" autocomplete="current-password" required></div>
+      <p class="text-sm font-medium text-error" data-error role="alert" hidden></p></div>
+    <div class="dlg-f"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary">Confirm</button></div>
+  </form>
+</dialog>
+
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>

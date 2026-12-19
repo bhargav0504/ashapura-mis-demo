@@ -1,0 +1,4 @@
+﻿date,time,ref,vehicle,driver,customer,qty_l,rate_rs,amount_rs,paid_now_rs
+2026-12-18,13:21,DL-261218-0001,V01,Demo Driver One,Customer A (demo),2000.00,1.00,2000.00,1500.00
+2026-12-18,13:21,DL-261218-0002,V01,Demo Driver One,Customer B (demo),2000.00,1.00,2000.00,2000.00
+2026-12-18,13:21,DL-261218-0005,V01,Demo Driver One,Customer A (demo),1500.00,1.00,1500.00,1000.00

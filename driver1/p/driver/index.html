@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="driver1"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/driver"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>Home · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/driver1/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/live.js" defer></script><script src="/ashapura-mis-demo/static/js/offline.js" defer></script><script src="/ashapura-mis-demo/static/js/driver.js" defer></script>
+</head>
+<body class="bg-bg"><div class="preview-bar">Preview with invented demo data. Signed in as <b>Driver (English)</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<script id="i18n" type="application/json">{"home": "Home", "route": "Route", "add": "Add entry", "reconcile": "Reconcile", "more": "More", "water_remaining": "Water remaining", "plant_issued": "Plant issued", "deliveries_done": "Deliveries", "customer_cash": "Customer cash", "atm_cash": "ATM cash", "credit_given": "Credit given", "cash_in_hand": "Cash in hand", "digital": "UPI / bank", "next_stop": "Next stop", "start_trip": "Start trip", "customer_delivery": "Customer delivery", "customer_collection": "Customer collection", "atm_refill": "ATM water refill", "atm_collection": "ATM collection", "request_water": "Request water", "report_issue": "Report issue", "midday_recon": "Midday reconciliation", "end_day": "End day", "accept_load": "Accept load", "report_difference": "Report difference", "water_issued_by_plant": "Water issued by plant", "no_trip": "No trip assigned yet. The office will assign one.", "customer": "Customer", "litres_delivered": "Litres delivered", "rate": "Rate", "sale_amount": "Sale amount", "paid_now": "Paid for this delivery", "old_credit_recovered": "Old credit recovered", "payment_method": "Payment method", "reference": "Payment reference", "new_credit": "New credit", "total_collected": "Total collected", "outstanding_before": "Previous outstanding", "outstanding_after": "Updated outstanding", "full_paid": "Full paid", "full_credit": "Full credit", "confirm": "Confirm", "cancel": "Cancel", "save": "Save", "notes": "Notes", "atm": "Water ATM", "amount_collected": "Amount collected", "level_before": "Level before (optional)", "level_after": "Level after (optional)", "level_source": "How was the level found?", "counter_reading": "Meter / counter reading (optional)", "litres_needed": "Litres needed", "issue_type": "Type of issue", "description": "Description", "litres_lost": "Litres lost (if any)", "expected_water": "Expected water", "measured_water": "Measured water", "not_measured": "Could not measure", "expected_cash": "Expected cash", "counted_cash": "Cash counted", "difference": "Difference", "water_to_return": "Water to return to plant", "cash_to_hand_over": "Cash to hand over", "receiving_plant": "Receiving plant", "storage": "Storage tank", "reason": "Reason / explanation", "submit": "Submit", "carry_forward": "Stays with vehicle", "saved_online": "Saved", "saved_device": "Saved on phone. Will send when online.", "waiting_sync": "waiting to send", "requires_review": "Needs review", "sync_now": "Send now", "online": "Online", "offline": "Offline", "synced": "All sent", "provisional": "includes entries not yet sent", "skip_stop": "Skip stop", "navigate": "Navigate", "done": "Done", "pending": "Pending", "skipped": "Skipped", "expense": "Vehicle expense (fuel etc.)", "category": "Category", "amount": "Amount", "language": "Language", "sign_out": "Sign out", "sync_status": "Sending status", "location_note": "Location is recorded with entries during work only.", "pay_more_than_sale": "Payment is more than the sale", "credit_not_allowed": "Credit not allowed for this customer", "trip": "Trip", "vehicle": "Vehicle", "awaiting_plant": "Waiting for plant to confirm", "back": "Back", "correction": "Ask for a correction", "correct_litres": "Correct litres", "reported_qty": "Litres you actually received", "credit_limit_exceeded": "Credit limit exceeded", "waiting_for_water": "Waiting for the plant to load water", "planned_water": "Planned water", "ask_plant_or_request": "No water on the vehicle yet. Go to the plant, or use Request water.", "recon_receipt": "Receipt"}</script>
+<div id="driver" class="mx-auto flex min-h-dvh max-w-xl flex-col bg-bg" data-user="fa74d1f4-b124-46b6-85ae-8c62ee914f8e">
+  <header class="sticky top-0 z-20 bg-navy px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] text-white">
+    <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-bold"><svg class="h-5 w-5 text-[#5fd3d2]" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ASHAPURA ENTERPRISE</div>
+      <div class="flex items-center gap-2 text-xs font-semibold">
+        <span class="rounded-full bg-warning px-2 py-0.5" data-d="waiting-badge" hidden><span data-d="waiting-n"></span> waiting to send</span>
+        <span class="rounded-full bg-success px-2 py-0.5" data-d="net">Online</span>
+      </div>
+    </div>
+    <div class="mt-1 text-sm text-white/80" data-d="subtitle" hidden></div>
+  </header>
+
+  <main id="main" class="flex-1 px-3 pb-28 pt-3">
+    <button type="button" class="mb-2 inline-flex min-h-11 items-center gap-1 font-semibold text-blue" data-go="home" data-back hidden><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-left"></use></svg>Back</button>
+    <div data-d="loading"><div class="spinner" role="status" aria-label="Loading"></div></div>
+    <div class="notice notice-bad" data-d="fatal" role="alert" hidden></div>
+
+    
+    <section data-view="home" hidden class="space-y-4">
+      <div class="notice notice-warn" data-d="from-cache" hidden>Offline — includes entries not yet sent</div>
+      <div class="notice notice-bad" data-d="rejected" hidden><b>Needs review</b> · <button type="button" class="underline" data-go="more"><span data-d="rejected-n"></span> ×</button></div>
+      <div class="notice notice-info" data-d="no-trip" hidden>No trip assigned yet. The office will assign one.</div>
+      <div data-d="trip-home" hidden class="space-y-4">
+        <section class="rounded-2xl bg-white p-4 shadow-sm" aria-label="Water remaining">
+          <div class="text-sm font-semibold text-muted">Water remaining</div>
+          <div class="num mt-1 text-4xl font-extrabold text-navy" data-d="water"></div>
+          <svg class="mt-2 block h-3 w-full overflow-hidden rounded-full" viewBox="0 0 100 3" preserveAspectRatio="none" role="progressbar" aria-valuemin="0" aria-valuemax="100" data-d="water-bar">
+            <rect width="100" height="3" rx="1.5" class="fill-teal-50"></rect><rect width="0" height="3" rx="1.5" class="fill-teal" data-d="water-fill"></rect></svg>
+          <div class="mt-1 flex justify-between text-xs text-muted"><span data-d="water-pct"></span><span>Plant issued: <span data-d="issued"></span></span></div>
+          <div class="mt-1 text-xs text-warning" data-d="water-prov" hidden>* includes entries not yet sent</div>
+        </section>
+        <section class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">Customer cash</div><div class="num mt-0.5 text-lg font-bold " data-d="s-customer_cash"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">ATM cash</div><div class="num mt-0.5 text-lg font-bold " data-d="s-atm_cash"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">Credit given</div><div class="num mt-0.5 text-lg font-bold text-warning" data-d="s-credit_given"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">Cash in hand</div><div class="num mt-0.5 text-lg font-bold text-navy" data-d="s-cash_in_hand"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">UPI / bank</div><div class="num mt-0.5 text-lg font-bold " data-d="s-digital"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">Deliveries</div><div class="num mt-0.5 text-lg font-bold " data-d="s-deliveries_done"></div></div>
+        </section>
+        <div data-d="loads" class="space-y-3"></div>
+        <div class="notice notice-info" data-d="waiting-water" hidden><b>Waiting for the plant to load water</b><br><span data-d="waiting-water-text"></span></div>
+        <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-act="start_trip" hidden><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>Start trip</button>
+        <section class="rounded-2xl border-2 border-blue/30 bg-blue-50 p-4" data-d="next" hidden>
+          <div class="text-xs font-bold uppercase tracking-wide text-blue">Next stop</div>
+          <div class="mt-0.5 text-lg font-bold" data-d="next-name"></div>
+          <div class="text-sm text-muted" data-d="next-addr"></div>
+          <div class="mt-3 grid gap-2">
+            <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-d="next-deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>Customer delivery</button>
+            <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-d="next-refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM water refill</button>
+            <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-d="next-collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM collection</button>
+            <a class="btn btn-secondary btn-lg" target="_blank" rel="noopener noreferrer" data-d="next-nav" hidden><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#navigation"></use></svg>Navigate</a>
+          </div>
+        </section>
+        <div data-d="home-actions" hidden><div class="grid gap-2">
+  <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-go="deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>Customer delivery</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>Customer collection</button>
+  <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-go="atm_refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM water refill</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="atm_collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM collection</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="request"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>Request water</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="issue"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg>Report issue</button>
+  <div class="grid grid-cols-2 gap-2">
+    <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="reconcile" data-kind="midday"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#scale"></use></svg>Midday reconciliation</button>
+    <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="reconcile" data-kind="end_of_day"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>End day</button>
+  </div>
+</div>
+</div>
+        <div class="notice notice-warn" data-d="awaiting" hidden><b>Waiting for plant to confirm</b><br><span data-d="awaiting-text"></span> <a data-d="recon-receipt" class="font-semibold underline" hidden>Receipt</a></div>
+      </div>
+    </section>
+
+    <section data-view="add" hidden><div class="grid gap-2">
+  <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-go="deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>Customer delivery</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>Customer collection</button>
+  <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-go="atm_refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM water refill</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="atm_collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM collection</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="request"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>Request water</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="issue"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg>Report issue</button>
+  
+</div>
+</section>
+
+    
+    <section data-view="route" hidden class="space-y-3">
+      <h1 class="text-xl font-bold text-navy">Route · <span data-d="route-name"></span></h1>
+      <div class="notice notice-info" data-d="route-instr" hidden></div>
+      <div class="notice notice-info" data-d="route-empty" hidden>No trip assigned yet. The office will assign one.</div>
+      <ol class="space-y-2" data-d="stops"></ol>
+    </section>
+
+    
+<section data-view="deliver" hidden>
+<form data-dform="record_delivery" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">Customer delivery</h1>
+  <input type="hidden" name="trip_stop_id">
+  <div class="field"><label class="label" for="dv-c">Customer</label><select id="dv-c" name="customer_id" class="input" data-list="customers" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="cust-box" hidden><dl class="kv">
+    <div><dt>Rate</dt><dd data-o="rate"></dd></div><div><dt>Previous outstanding</dt><dd data-o="before"></dd></div><div><dt>Water remaining</dt><dd data-o="water"></dd></div></dl></div>
+  <div class="field"><label class="label" for="dv-q">Litres delivered (L)</label><input id="dv-q" name="qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <div class="rounded-xl bg-navy p-3 text-white"><div class="text-xs text-white/70">Sale amount</div><div class="num text-2xl font-bold" data-o="sale">Rs. 0</div></div>
+  <div class="grid grid-cols-2 gap-2"><button type="button" class="btn btn-secondary btn-lg" data-fillpay="full">Full paid</button><button type="button" class="btn btn-secondary btn-lg" data-fillpay="none">Full credit</button></div>
+  <div class="field"><label class="label" for="dv-p">Paid for this delivery (Rs.)</label><input id="dv-p" name="current_paid" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+  <div class="field" data-o="rec-box" hidden><label class="label" for="dv-r">Old credit recovered (Rs.)</label><input id="dv-r" name="previous_recovered" class="input num" inputmode="decimal" autocomplete="off"><p class="help">Previous outstanding: <span data-o="before2"></span></p></div>
+  <div data-o="pay-box" hidden class="space-y-4">
+    <fieldset><legend class="label">Payment method</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+    <label class="flex min-h-11 items-center gap-2 text-sm font-medium" data-o="split-box"><input type="checkbox" name="split" class="h-5 w-5">Part cash, part UPI</label>
+    <div class="field" data-o="upi-box" hidden><label class="label" for="dv-u">UPI part (Rs.)</label><input id="dv-u" name="upi_part" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field" data-o="ref-box" hidden><label class="label" for="dv-ref">Payment reference</label><input id="dv-ref" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  </div>
+  <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv">
+    <div><dt>Sale amount</dt><dd data-o="sale2"></dd></div><div><dt>Paid for this delivery</dt><dd data-o="paid"></dd></div>
+    <div><dt>New credit</dt><dd data-o="credit"></dd></div><div><dt>Old credit recovered</dt><dd data-o="rec"></dd></div>
+    <div><dt>Total collected</dt><dd class="text-lg text-navy" data-o="total"></dd></div><div><dt>Updated outstanding</dt><dd data-o="after"></dd></div>
+    <div><dt>Water remaining</dt><dd data-o="water-after"></dd></div></dl></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="field"><label class="label" for="dv-n">Notes</label><input id="dv-n" name="notes" class="input" maxlength="300"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Confirm · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="collect" hidden>
+<form data-dform="record_collection" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">Customer collection</h1>
+  <div class="field"><label class="label" for="cl-c">Customer</label><select id="cl-c" name="customer_id" class="input" data-list="owing" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 shadow-sm" data-o="cust-box" hidden><dl class="kv"><div><dt>Previous outstanding</dt><dd class="text-warning" data-o="before"></dd></div><div><dt>Updated outstanding</dt><dd data-o="after"></dd></div></dl></div>
+  <div class="field"><label class="label" for="cl-a">Amount collected (Rs.)</label><input id="cl-a" name="amount" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <fieldset><legend class="label">Payment method</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+  <div class="field" data-o="ref-box" hidden><label class="label" for="cl-r">Payment reference</label><input id="cl-r" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Confirm · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="atm_refill" hidden>
+<form data-dform="record_atm_refill" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ATM water refill</h1>
+  <div class="field"><label class="label" for="ar-a">Water ATM</label><select id="ar-a" name="atm_id" class="input" data-list="atms" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="atm-box" hidden>
+  <div class="font-semibold" data-o="atm-title"></div>
+  <dl class="kv"><div><dt>Capacity</dt><dd data-o="atm-cap"></dd></div><div><dt>Last refill</dt><dd data-o="atm-refill"></dd></div>
+    <div><dt>Level after last refill</dt><dd data-o="atm-level"></dd></div><div><dt>Last collection</dt><dd data-o="atm-coll"></dd></div></dl>
+  <p class="mt-1 text-xs text-muted">Water ATM: water may have been dispensed since the last visit.</p>
+</div>
+
+  <div class="field"><label class="label" for="ar-q">Litres delivered (L)</label><input id="ar-q" name="qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <div class="grid grid-cols-2 gap-3">
+    <div class="field"><label class="label" for="ar-b">Level before (optional) (L)</label><input id="ar-b" name="level_before_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field"><label class="label" for="ar-f">Level after (optional) (L)</label><input id="ar-f" name="level_after_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+  </div>
+  <div class="field" data-o="src-box" hidden><label class="label" for="ar-s">How was the level found?</label><select id="ar-s" name="level_source" class="input"><option value="measured">Measured</option><option value="sensor">Sensor reported</option><option value="estimated">Estimated</option></select></div>
+  <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv"><div><dt>Water remaining</dt><dd data-o="water"></dd></div><div><dt>→</dt><dd class="text-lg text-navy" data-o="water-after"></dd></div></dl></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Confirm · <span data-o="btn-total">0 L</span></button></div>
+</form>
+</section>
+
+<section data-view="atm_collect" hidden>
+<form data-dform="record_atm_collection" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ATM collection</h1>
+  <div class="field"><label class="label" for="ac-a">Water ATM</label><select id="ac-a" name="atm_id" class="input" data-list="atms" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="atm-box" hidden>
+  <div class="font-semibold" data-o="atm-title"></div>
+  <dl class="kv"><div><dt>Capacity</dt><dd data-o="atm-cap"></dd></div><div><dt>Last refill</dt><dd data-o="atm-refill"></dd></div>
+    <div><dt>Level after last refill</dt><dd data-o="atm-level"></dd></div><div><dt>Last collection</dt><dd data-o="atm-coll"></dd></div></dl>
+  <p class="mt-1 text-xs text-muted">Water ATM: water may have been dispensed since the last visit.</p>
+</div>
+
+  <div class="field"><label class="label" for="ac-m">Amount collected (Rs.)</label><input id="ac-m" name="amount" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <fieldset><legend class="label">Payment method</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+  <div class="field" data-o="ref-box" hidden><label class="label" for="ac-r">Payment reference</label><input id="ac-r" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  <div class="field"><label class="label" for="ac-c">Meter / counter reading (optional)</label><input id="ac-c" name="counter_reading" class="input" inputmode="numeric" maxlength="40" autocomplete="off"></div>
+  <div class="field"><label class="label" for="ac-n">Notes</label><input id="ac-n" name="remarks" class="input" maxlength="300"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Confirm · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="request" hidden>
+<form data-dform="request_water" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">Request water</h1>
+  <div data-o="open-requests" class="space-y-2"></div>
+  <div class="field"><label class="label" for="rq-q">Litres needed (L)</label><input id="rq-q" name="qty_l" class="input input-big num" inputmode="numeric" autocomplete="off" required></div>
+  <div class="field"><label class="label" for="rq-n">Notes</label><input id="rq-n" name="note" class="input" maxlength="300"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Submit</button></div>
+</form>
+</section>
+
+<section data-view="issue" hidden>
+<form data-dform="report_issue" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">Report issue</h1>
+  <div class="field"><label class="label" for="is-t">Type of issue</label><select id="is-t" name="issue_type" class="input">
+    <option value="leakage">Leakage</option><option value="breakdown">Vehicle breakdown</option><option value="customer_absent">Customer not available</option>
+    <option value="road_blocked">Road blocked</option><option value="atm_fault">ATM fault</option><option value="other">Other</option></select></div>
+  <div class="field"><label class="label" for="is-d">Description</label><textarea id="is-d" name="description" class="input" rows="3" maxlength="500" required></textarea></div>
+  <div class="field" data-o="lost-box"><label class="label" for="is-q">Litres lost (if any) (L)</label><input id="is-q" name="qty_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Submit</button></div>
+</form>
+</section>
+
+    <section data-view="reconcile" hidden class="space-y-4">
+  <h1 class="text-xl font-bold text-navy">Reconcile</h1>
+  <div class="notice notice-info" data-r="blocked" hidden></div>
+  <div data-r="loading" hidden><div class="spinner" role="status" aria-label="Loading"></div></div>
+  <form data-dform="submit_reconciliation" class="space-y-4" novalidate hidden>
+    <div class="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Reconcile">
+      <label class="choice"><input type="radio" name="kind" value="midday" class="sr-only" checked><span>Midday reconciliation</span></label>
+      <label class="choice"><input type="radio" name="kind" value="end_of_day" class="sr-only"><span>End day</span></label>
+    </div>
+    <section class="rounded-xl bg-white p-3 shadow-sm">
+      <h2 class="mb-1 flex items-center gap-2 font-bold text-teal"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>Water</h2>
+      <dl class="kv"><div><dt>Opening</dt><dd data-r="w-opening"></dd></div><div><dt>Plant issued</dt><dd data-r="w-issued"></dd></div><div><dt>Additional</dt><dd data-r="w-additional"></dd></div>
+        <div><dt>Customers</dt><dd data-r="w-customers"></dd></div><div><dt>ATMs</dt><dd data-r="w-atms"></dd></div><div><dt>Returned earlier</dt><dd data-r="w-returned"></dd></div>
+        <div><dt>Leakage / loss</dt><dd data-r="w-loss"></dd></div><div><dt>Expected water</dt><dd class="text-lg text-navy" data-r="w-expected"></dd></div></dl>
+    </section>
+    <section class="rounded-xl bg-white p-3 shadow-sm">
+      <h2 class="mb-1 flex items-center gap-2 font-bold text-success"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>Cash</h2>
+      <dl class="kv"><div><dt>Opening</dt><dd data-r="c-opening"></dd></div><div><dt>Customer cash</dt><dd data-r="c-customer"></dd></div><div><dt>Old credit recovered</dt><dd data-r="c-recovered"></dd></div>
+        <div><dt>ATM cash</dt><dd data-r="c-atm"></dd></div><div><dt>Handed over earlier</dt><dd data-r="c-handed"></dd></div><div><dt>Approved expenses</dt><dd data-r="c-expenses"></dd></div>
+        <div><dt>Expected cash</dt><dd class="text-lg text-navy" data-r="c-expected"></dd></div></dl>
+      <div class="mt-2 border-t border-line pt-2 text-sm text-muted" data-r="c-info"></div>
+    </section>
+    <div class="field"><label class="label" for="rc-w">Measured water (L)</label><input id="rc-w" name="measured_water_l" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+    <label class="flex min-h-11 items-center gap-2 text-sm font-medium"><input type="checkbox" name="unmeasured" class="h-5 w-5">Could not measure (UNMEASURED)</label>
+    <div class="notice" data-r="w-diff" hidden></div>
+    <div class="field"><label class="label" for="rc-c">Cash counted (Rs.)</label><input id="rc-c" name="counted_cash" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+    <div class="notice" data-r="c-diff" hidden></div>
+    <div class="field"><label class="label" for="rc-rw">Water to return to plant (L)</label><input id="rc-rw" name="return_water_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field"><label class="label" for="rc-h">Cash to hand over (Rs.)</label><input id="rc-h" name="handover_cash" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="grid gap-3" data-r="plant-box" hidden>
+      <div class="field"><label class="label" for="rc-p">Receiving plant</label><select id="rc-p" name="plant_id" class="input" data-list="plants"></select></div>
+      <div class="field" data-r="storage-box" hidden><label class="label" for="rc-s">Storage tank</label><select id="rc-s" name="storage_id" class="input"></select></div>
+    </div>
+    <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv"><div><dt>Stays with vehicle</dt><dd class="text-lg text-navy" data-r="carry"></dd></div></dl></div>
+    <div class="field" data-r="reason-box" hidden><label class="label" for="rc-x">Reason / explanation</label><textarea id="rc-x" name="reason" class="input" rows="3" maxlength="500"></textarea></div>
+    <div class="notice notice-warn" data-r="pending-stops" hidden></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div>
+    <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>Submit</button></div>
+  </form>
+</section>
+
+    <section data-view="more" hidden class="space-y-5">
+  <section class="rounded-2xl bg-white p-4 shadow-sm">
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#upload-cloud"></use></svg>Sending status</h2>
+    <p class="text-sm text-success" data-m="synced">All sent</p>
+    <ul class="space-y-2" data-m="queue"></ul>
+    <p class="mt-2 text-sm text-error" data-m="sync-error" hidden></p>
+    <button type="button" class="btn btn-secondary mt-3" data-act="sync"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#refresh-cw"></use></svg>Send now</button>
+  </section>
+  <section class="space-y-3 rounded-2xl bg-white p-4 shadow-sm" data-m="expense" hidden>
+    <h2 class="flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg>Vehicle expense (fuel etc.)</h2>
+    <form data-dform="record_expense" class="space-y-3" novalidate>
+      <div class="field"><label class="label" for="ex-c">Category</label><select id="ex-c" name="category_id" class="input" data-list="expense_categories"></select></div>
+      <div class="field"><label class="label" for="ex-a">Amount (Rs.)</label><input id="ex-a" name="amount" class="input num" inputmode="decimal" autocomplete="off" required></div>
+      <div class="field"><label class="label" for="ex-d">Description</label><input id="ex-d" name="description" class="input" maxlength="300"></div>
+      <div data-o="errors" class="space-y-2" role="alert"></div>
+      <button class="btn btn-primary">Save</button>
+    </form>
+  </section>
+  <section class="rounded-2xl bg-white p-4 shadow-sm" data-m="corrections" hidden>
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#undo-2"></use></svg>Ask for a correction</h2>
+    <ul class="divide-y divide-line" data-m="deliveries"></ul>
+  </section>
+  <section class="rounded-2xl bg-white p-4 shadow-sm">
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#languages"></use></svg>Language</h2>
+    <form method="post" action="/account" class="grid grid-cols-3 gap-2"><input type="hidden" name="csrfmiddlewaretoken" value=""><input type="hidden" name="action" value="language"><input type="hidden" name="back" value="/driver">
+      <button name="language" value="gu" class="btn btn-secondary">ગુજરાતી</button><button name="language" value="hi" class="btn btn-secondary">हिंदी</button><button name="language" value="en" class="btn btn-primary">English</button>
+    </form>
+    <p class="mt-3 flex items-start gap-2 text-xs text-muted"><svg class="h-4 w-4 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map-pin"></use></svg>Location is recorded with entries during work only.</p>
+  </section>
+  <section class="grid gap-2">
+    <a class="btn btn-secondary btn-lg" href="/ashapura-mis-demo/driver1/p/driver/account/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-list"></use></svg>Password</a>
+    <form method="post" action="/logout" data-d="logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="btn btn-danger btn-lg w-full"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg>Sign out</button></form>
+  </section>
+</section>
+
+  </main>
+
+  <nav class="fixed inset-x-0 bottom-0 z-20 mx-auto grid max-w-xl grid-cols-5 border-t border-line bg-white pb-[env(safe-area-inset-bottom)]" aria-label="Driver">
+    <button type="button" data-go="home" data-tabbtn="home" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#home"></use></svg>Home</button><button type="button" data-go="route" data-tabbtn="route" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map-pin"></use></svg>Route</button><button type="button" data-go="add" data-tabbtn="add" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#plus-circle"></use></svg>Add entry</button><button type="button" data-go="reconcile" data-tabbtn="reconcile" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#scale"></use></svg>Reconcile</button><button type="button" data-go="more" data-tabbtn="more" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-checks"></use></svg>More</button>
+  </nav>
+</div>
+<dialog id="dlg-dispute" class="dlg"><form data-dform="respond_load" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">Report difference</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Cancel" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b space-y-3"><input type="hidden" name="load_id">
+    <div class="field"><label class="label" for="dp-q">Litres you actually received (L)</label><input id="dp-q" name="reported_qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+    <div class="field"><label class="label" for="dp-n">Reason / explanation</label><textarea id="dp-n" name="note" class="input" rows="3" maxlength="500" required></textarea></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">Submit</button></div>
+</form></dialog>
+<dialog id="dlg-skip" class="dlg"><form data-dform="skip_stop" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">Skip stop: <span data-o="stop-name"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Cancel" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b"><input type="hidden" name="trip_stop_id">
+    <div class="field"><label class="label" for="sk-r">Reason / explanation</label><select id="sk-r" name="reason" class="input">
+      <option value="customer_absent">Customer not available</option><option value="customer_refused">Customer did not need water</option>
+      <option value="road_blocked">Road blocked</option><option value="no_water_left">No water left</option><option value="time_over">Ran out of time</option></select></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">Confirm</button></div>
+</form></dialog>
+<dialog id="dlg-corr" class="dlg"><form data-dform="request_correction" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">Ask for a correction</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Cancel" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b space-y-3"><input type="hidden" name="delivery_id"><p class="text-sm" data-o="corr-what"></p>
+    <div class="field"><label class="label" for="co-q">Correct litres (L)</label><input id="co-q" name="new_qty_l" class="input num" inputmode="decimal" autocomplete="off" required></div>
+    <div class="field"><label class="label" for="co-r">Reason / explanation</label><textarea id="co-r" name="reason" class="input" rows="3" maxlength="500" required></textarea></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">Submit</button></div>
+</form></dialog>
+<dialog id="dlg-recon" class="dlg">
+  <div class="dlg-h"><h2 class="dlg-t">Confirm</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="Cancel" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b"><dl class="kv"><div><dt>Measured water</dt><dd data-o="cf-water"></dd></div><div><dt>Cash counted</dt><dd data-o="cf-cash"></dd></div>
+    <div><dt>Water to return to plant</dt><dd data-o="cf-ret"></dd></div><div><dt>Cash to hand over</dt><dd data-o="cf-hand"></dd></div>
+    <div><dt>Stays with vehicle</dt><dd class="text-lg text-navy" data-o="cf-carry"></dd></div></dl>
+    <div class="notice notice-bad mt-3" data-o="cf-error" role="alert" hidden></div></div>
+  <div class="dlg-f"><button type="button" class="btn btn-secondary" data-close>Cancel</button><button type="button" class="btn btn-success" data-act="recon-confirm">Confirm</button></div>
+</dialog>
+
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>

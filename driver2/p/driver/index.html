@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="gu">
+<head><meta name="robots" content="noindex, nofollow"><meta name="preview-role" content="driver2"><meta name="preview-base" content="/ashapura-mis-demo/"><meta name="preview-path" content="/driver"><script src="/ashapura-mis-demo/static/preview/preview.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123047">
+  <meta name="csrf-cookie" content="csrftoken">
+  <meta name="csrf-token" content="">
+  <meta name="htmx-config" content='{"includeIndicatorStyles":false,"allowEval":false,"allowScriptTags":false,"historyCacheSize":0,"selfRequestsOnly":true}'>
+  <title>હોમ · Ashapura Enterprise</title>
+  <link rel="manifest" href="/ashapura-mis-demo/driver2/p/manifest.webmanifest/index.json">
+  <link rel="icon" href="/ashapura-mis-demo/static/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/ashapura-mis-demo/static/img/apple-touch-icon.png">
+  
+  <link rel="stylesheet" href="/ashapura-mis-demo/static/css/app.css">
+  <script src="/ashapura-mis-demo/static/vendor/htmx-2.0.11.min.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/app.js" defer></script>
+  <script src="/ashapura-mis-demo/static/js/live.js" defer></script><script src="/ashapura-mis-demo/static/js/offline.js" defer></script><script src="/ashapura-mis-demo/static/js/driver.js" defer></script>
+</head>
+<body class="bg-bg"><div class="preview-bar">Preview with invented demo data. Signed in as <b>Driver (Gujarati)</b>. Nothing can be saved here. <a href="/ashapura-mis-demo/">Switch role</a></div>
+
+<script id="i18n" type="application/json">{"home": "\u0ab9\u0acb\u0aae", "route": "\u0ab0\u0ac2\u0a9f", "add": "\u0a8f\u0aa8\u0acd\u0a9f\u0acd\u0ab0\u0ac0", "reconcile": "\u0ab9\u0abf\u0ab8\u0abe\u0aac", "more": "\u0ab5\u0aa7\u0ac1", "water_remaining": "\u0aac\u0abe\u0a95\u0ac0 \u0aaa\u0abe\u0aa3\u0ac0", "plant_issued": "\u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f\u0ac7 \u0a86\u0aaa\u0ac7\u0ab2\u0ac1\u0a82", "deliveries_done": "\u0aa1\u0abf\u0ab2\u0abf\u0ab5\u0ab0\u0ac0", "customer_cash": "\u0a97\u0acd\u0ab0\u0abe\u0ab9\u0a95 \u0ab0\u0acb\u0a95\u0aa1", "atm_cash": "ATM \u0ab0\u0acb\u0a95\u0aa1", "credit_given": "\u0a89\u0aa7\u0abe\u0ab0 \u0a86\u0aaa\u0acd\u0aaf\u0ac1\u0a82", "cash_in_hand": "\u0ab9\u0abe\u0aa5\u0aae\u0abe\u0a82 \u0ab0\u0acb\u0a95\u0aa1", "digital": "UPI / \u0aac\u0ac7\u0a82\u0a95", "next_stop": "\u0a86\u0a97\u0ab3\u0aa8\u0ac1\u0a82 \u0ab8\u0acd\u0a9f\u0acb\u0aaa", "start_trip": "\u0a9f\u0acd\u0ab0\u0abf\u0aaa \u0ab6\u0ab0\u0ac2 \u0a95\u0ab0\u0acb", "customer_delivery": "\u0a97\u0acd\u0ab0\u0abe\u0ab9\u0a95 \u0aa1\u0abf\u0ab2\u0abf\u0ab5\u0ab0\u0ac0", "customer_collection": "\u0a97\u0acd\u0ab0\u0abe\u0ab9\u0a95 \u0ab5\u0ab8\u0ac2\u0ab2\u0abe\u0aa4", "atm_refill": "ATM \u0aaa\u0abe\u0aa3\u0ac0 \u0aad\u0ab0\u0acb", "atm_collection": "ATM \u0ab5\u0ab8\u0ac2\u0ab2\u0abe\u0aa4", "request_water": "\u0aaa\u0abe\u0aa3\u0ac0 \u0aae\u0abe\u0a82\u0a97\u0acb", "report_issue": "\u0ab8\u0aae\u0ab8\u0acd\u0aaf\u0abe \u0a9c\u0aa3\u0abe\u0ab5\u0acb", "midday_recon": "\u0aac\u0aaa\u0acb\u0ab0\u0aa8\u0acb \u0ab9\u0abf\u0ab8\u0abe\u0aac", "end_day": "\u0aa6\u0abf\u0ab5\u0ab8 \u0aaa\u0ac2\u0ab0\u0acb", "accept_load": "\u0ab2\u0acb\u0aa1 \u0ab8\u0acd\u0ab5\u0ac0\u0a95\u0abe\u0ab0\u0acb", "report_difference": "\u0aab\u0ab0\u0a95 \u0a9c\u0aa3\u0abe\u0ab5\u0acb", "water_issued_by_plant": "\u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f\u0ac7 \u0a86\u0aaa\u0ac7\u0ab2\u0ac1\u0a82 \u0aaa\u0abe\u0aa3\u0ac0", "no_trip": "\u0ab9\u0a9c\u0ac0 \u0a9f\u0acd\u0ab0\u0abf\u0aaa \u0aa8\u0aa5\u0ac0. \u0a93\u0aab\u0abf\u0ab8 \u0a86\u0aaa\u0ab6\u0ac7.", "customer": "\u0a97\u0acd\u0ab0\u0abe\u0ab9\u0a95", "litres_delivered": "\u0a86\u0aaa\u0ac7\u0ab2\u0abe \u0ab2\u0abf\u0a9f\u0ab0", "rate": "\u0aad\u0abe\u0ab5", "sale_amount": "\u0ab5\u0ac7\u0a9a\u0abe\u0aa3 \u0ab0\u0a95\u0aae", "paid_now": "\u0a86 \u0aa1\u0abf\u0ab2\u0abf\u0ab5\u0ab0\u0ac0\u0aa8\u0abe \u0a9a\u0ac2\u0a95\u0ab5\u0acd\u0aaf\u0abe", "old_credit_recovered": "\u0a9c\u0ac2\u0aa8\u0ac1\u0a82 \u0a89\u0aa7\u0abe\u0ab0 \u0ab5\u0ab8\u0ac2\u0ab2", "payment_method": "\u0a9a\u0ac1\u0a95\u0ab5\u0aa3\u0ac0 \u0ab0\u0ac0\u0aa4", "reference": "\u0a9a\u0ac1\u0a95\u0ab5\u0aa3\u0ac0 \u0ab0\u0ac7\u0aab\u0ab0\u0aa8\u0acd\u0ab8", "new_credit": "\u0aa8\u0ab5\u0ac1\u0a82 \u0a89\u0aa7\u0abe\u0ab0", "total_collected": "\u0a95\u0ac1\u0ab2 \u0ab5\u0ab8\u0ac2\u0ab2", "outstanding_before": "\u0a85\u0a97\u0abe\u0a89\u0aa8\u0ac1\u0a82 \u0aac\u0abe\u0a95\u0ac0", "outstanding_after": "\u0aa8\u0ab5\u0ac1\u0a82 \u0aac\u0abe\u0a95\u0ac0", "full_paid": "\u0aaa\u0ac2\u0ab0\u0abe \u0a9a\u0ac2\u0a95\u0ab5\u0acd\u0aaf\u0abe", "full_credit": "\u0aaa\u0ac2\u0ab0\u0ac1\u0a82 \u0a89\u0aa7\u0abe\u0ab0", "confirm": "\u0aaa\u0ac1\u0ab7\u0acd\u0a9f\u0abf \u0a95\u0ab0\u0acb", "cancel": "\u0ab0\u0aa6 \u0a95\u0ab0\u0acb", "save": "\u0ab8\u0ac7\u0ab5 \u0a95\u0ab0\u0acb", "notes": "\u0aa8\u0acb\u0a82\u0aa7", "atm": "\u0ab5\u0acb\u0a9f\u0ab0 ATM", "amount_collected": "\u0ab5\u0ab8\u0ac2\u0ab2 \u0ab0\u0a95\u0aae", "level_before": "\u0aaa\u0ab9\u0ac7\u0ab2\u0abe\u0aa8\u0ac1\u0a82 \u0ab2\u0ac7\u0ab5\u0ab2 (\u0ab5\u0ac8\u0a95\u0ab2\u0acd\u0aaa\u0abf\u0a95)", "level_after": "\u0aaa\u0a9b\u0ac0\u0aa8\u0ac1\u0a82 \u0ab2\u0ac7\u0ab5\u0ab2 (\u0ab5\u0ac8\u0a95\u0ab2\u0acd\u0aaa\u0abf\u0a95)", "level_source": "\u0ab2\u0ac7\u0ab5\u0ab2 \u0a95\u0ac7\u0ab5\u0ac0 \u0ab0\u0ac0\u0aa4\u0ac7 \u0a9c\u0abe\u0aa3\u0acd\u0aaf\u0ac1\u0a82?", "counter_reading": "\u0aae\u0ac0\u0a9f\u0ab0 \u0ab0\u0ac0\u0aa1\u0abf\u0a82\u0a97 (\u0ab5\u0ac8\u0a95\u0ab2\u0acd\u0aaa\u0abf\u0a95)", "litres_needed": "\u0a9c\u0ab0\u0ac2\u0ab0\u0ac0 \u0ab2\u0abf\u0a9f\u0ab0", "issue_type": "\u0ab8\u0aae\u0ab8\u0acd\u0aaf\u0abe\u0aa8\u0acb \u0aaa\u0acd\u0ab0\u0a95\u0abe\u0ab0", "description": "\u0ab5\u0ab0\u0acd\u0aa3\u0aa8", "litres_lost": "\u0a97\u0ac1\u0aae\u0abe\u0ab5\u0ac7\u0ab2 \u0ab2\u0abf\u0a9f\u0ab0 (\u0a9c\u0acb \u0ab9\u0acb\u0aaf)", "expected_water": "\u0a85\u0aaa\u0ac7\u0a95\u0acd\u0ab7\u0abf\u0aa4 \u0aaa\u0abe\u0aa3\u0ac0", "measured_water": "\u0aae\u0abe\u0aaa\u0ac7\u0ab2\u0ac1\u0a82 \u0aaa\u0abe\u0aa3\u0ac0", "not_measured": "\u0aae\u0abe\u0aaa\u0ac0 \u0aa8 \u0ab6\u0a95\u0acd\u0aaf\u0abe", "expected_cash": "\u0a85\u0aaa\u0ac7\u0a95\u0acd\u0ab7\u0abf\u0aa4 \u0ab0\u0acb\u0a95\u0aa1", "counted_cash": "\u0a97\u0aa3\u0ac7\u0ab2\u0ac0 \u0ab0\u0acb\u0a95\u0aa1", "difference": "\u0aab\u0ab0\u0a95", "water_to_return": "\u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f\u0aa8\u0ac7 \u0aaa\u0abe\u0a9b\u0ac1\u0a82 \u0aaa\u0abe\u0aa3\u0ac0", "cash_to_hand_over": "\u0ab8\u0acb\u0a82\u0aaa\u0ab5\u0abe\u0aa8\u0ac0 \u0ab0\u0acb\u0a95\u0aa1", "receiving_plant": "\u0ab2\u0ac7\u0aa8\u0abe\u0ab0 \u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f", "storage": "\u0ab8\u0acd\u0a9f\u0acb\u0ab0\u0ac7\u0a9c \u0a9f\u0abe\u0a82\u0a95\u0ac0", "reason": "\u0a95\u0abe\u0ab0\u0aa3", "submit": "\u0ab8\u0aac\u0aae\u0abf\u0a9f \u0a95\u0ab0\u0acb", "carry_forward": "\u0ab5\u0abe\u0ab9\u0aa8\u0aae\u0abe\u0a82 \u0ab0\u0ab9\u0ac7\u0ab6\u0ac7", "saved_online": "\u0ab8\u0ac7\u0ab5 \u0aa5\u0aaf\u0ac1\u0a82", "saved_device": "\u0aab\u0acb\u0aa8\u0aae\u0abe\u0a82 \u0ab8\u0ac7\u0ab5. \u0a93\u0aa8\u0ab2\u0abe\u0a88\u0aa8 \u0aa5\u0aa4\u0abe\u0a82 \u0aae\u0acb\u0a95\u0ab2\u0abe\u0ab6\u0ac7.", "waiting_sync": "\u0aae\u0acb\u0a95\u0ab2\u0ab5\u0abe\u0aa8\u0ac1\u0a82 \u0aac\u0abe\u0a95\u0ac0", "requires_review": "\u0aa4\u0aaa\u0abe\u0ab8 \u0a9c\u0ab0\u0ac2\u0ab0\u0ac0", "sync_now": "\u0ab9\u0aae\u0aa3\u0abe\u0a82 \u0aae\u0acb\u0a95\u0ab2\u0acb", "online": "\u0a93\u0aa8\u0ab2\u0abe\u0a88\u0aa8", "offline": "\u0a93\u0aab\u0ab2\u0abe\u0a88\u0aa8", "synced": "\u0aac\u0aa7\u0ac1\u0a82 \u0aae\u0acb\u0a95\u0ab2\u0abe\u0aaf\u0ac1\u0a82", "provisional": "\u0aa8 \u0aae\u0acb\u0a95\u0ab2\u0ac7\u0ab2\u0ac0 \u0a8f\u0aa8\u0acd\u0a9f\u0acd\u0ab0\u0ac0 \u0ab8\u0ab9\u0abf\u0aa4", "skip_stop": "\u0ab8\u0acd\u0a9f\u0acb\u0aaa \u0a9b\u0acb\u0aa1\u0acb", "navigate": "\u0ab0\u0ab8\u0acd\u0aa4\u0acb", "done": "\u0aaa\u0ac2\u0ab0\u0acd\u0aa3", "pending": "\u0aac\u0abe\u0a95\u0ac0", "skipped": "\u0a9b\u0acb\u0aa1\u0acd\u0aaf\u0ac1\u0a82", "expense": "\u0ab5\u0abe\u0ab9\u0aa8 \u0a96\u0ab0\u0acd\u0a9a (\u0a87\u0a82\u0aa7\u0aa3 \u0ab5\u0a97\u0ac7\u0ab0\u0ac7)", "category": "\u0aaa\u0acd\u0ab0\u0a95\u0abe\u0ab0", "amount": "\u0ab0\u0a95\u0aae", "language": "\u0aad\u0abe\u0ab7\u0abe", "sign_out": "\u0ab8\u0abe\u0a87\u0aa8 \u0a86\u0a89\u0a9f", "sync_status": "\u0aae\u0acb\u0a95\u0ab2\u0ab5\u0abe\u0aa8\u0ac0 \u0ab8\u0acd\u0aa5\u0abf\u0aa4\u0abf", "location_note": "\u0ab2\u0acb\u0a95\u0ac7\u0ab6\u0aa8 \u0aab\u0a95\u0acd\u0aa4 \u0a95\u0abe\u0aae \u0aa6\u0ab0\u0aae\u0abf\u0aaf\u0abe\u0aa8 \u0a8f\u0aa8\u0acd\u0a9f\u0acd\u0ab0\u0ac0 \u0ab8\u0abe\u0aa5\u0ac7 \u0aa8\u0acb\u0a82\u0aa7\u0abe\u0aaf \u0a9b\u0ac7.", "pay_more_than_sale": "\u0a9a\u0ac1\u0a95\u0ab5\u0aa3\u0ac0 \u0ab5\u0ac7\u0a9a\u0abe\u0aa3 \u0a95\u0ab0\u0aa4\u0abe\u0a82 \u0ab5\u0aa7\u0ac1 \u0a9b\u0ac7", "credit_not_allowed": "\u0a86 \u0a97\u0acd\u0ab0\u0abe\u0ab9\u0a95\u0aa8\u0ac7 \u0a89\u0aa7\u0abe\u0ab0 \u0aa8\u0aa5\u0ac0", "trip": "\u0a9f\u0acd\u0ab0\u0abf\u0aaa", "vehicle": "\u0ab5\u0abe\u0ab9\u0aa8", "awaiting_plant": "\u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f\u0aa8\u0ac0 \u0aaa\u0ac1\u0ab7\u0acd\u0a9f\u0abf \u0aac\u0abe\u0a95\u0ac0", "back": "\u0aaa\u0abe\u0a9b\u0abe", "correction": "\u0ab8\u0ac1\u0aa7\u0abe\u0ab0\u0acb \u0aae\u0abe\u0a82\u0a97\u0acb", "correct_litres": "\u0ab8\u0abe\u0a9a\u0abe \u0ab2\u0abf\u0a9f\u0ab0", "reported_qty": "\u0a96\u0ab0\u0ac7\u0a96\u0ab0 \u0aae\u0ab3\u0ac7\u0ab2\u0abe \u0ab2\u0abf\u0a9f\u0ab0", "credit_limit_exceeded": "\u0a89\u0aa7\u0abe\u0ab0 \u0aae\u0ab0\u0acd\u0aaf\u0abe\u0aa6\u0abe \u0ab5\u0a9f\u0abe\u0ab5\u0ac0", "waiting_for_water": "\u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f \u0aaa\u0abe\u0aa3\u0ac0 \u0aad\u0ab0\u0ac7 \u0aa4\u0ac7\u0aa8\u0ac0 \u0ab0\u0abe\u0ab9 \u0a9c\u0ac1\u0a93", "planned_water": "\u0a86\u0aaf\u0acb\u0a9c\u0abf\u0aa4 \u0aaa\u0abe\u0aa3\u0ac0", "ask_plant_or_request": "\u0ab5\u0abe\u0ab9\u0aa8\u0aae\u0abe\u0a82 \u0ab9\u0a9c\u0ac0 \u0aaa\u0abe\u0aa3\u0ac0 \u0aa8\u0aa5\u0ac0. \u0aaa\u0acd\u0ab2\u0abe\u0aa8\u0acd\u0a9f \u0aaa\u0ab0 \u0a9c\u0abe\u0a93, \u0a85\u0aa5\u0ab5\u0abe \u0aaa\u0abe\u0aa3\u0ac0\u0aa8\u0ac0 \u0ab5\u0abf\u0aa8\u0a82\u0aa4\u0ac0 \u0a95\u0ab0\u0acb.", "recon_receipt": "\u0ab0\u0ab8\u0ac0\u0aa6"}</script>
+<div id="driver" class="mx-auto flex min-h-dvh max-w-xl flex-col bg-bg" data-user="22c1595b-07e5-4669-be32-1bf081ed0657">
+  <header class="sticky top-0 z-20 bg-navy px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] text-white">
+    <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-bold"><svg class="h-5 w-5 text-[#5fd3d2]" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ASHAPURA ENTERPRISE</div>
+      <div class="flex items-center gap-2 text-xs font-semibold">
+        <span class="rounded-full bg-warning px-2 py-0.5" data-d="waiting-badge" hidden><span data-d="waiting-n"></span> મોકલવાનું બાકી</span>
+        <span class="rounded-full bg-success px-2 py-0.5" data-d="net">ઓનલાઈન</span>
+      </div>
+    </div>
+    <div class="mt-1 text-sm text-white/80" data-d="subtitle" hidden></div>
+  </header>
+
+  <main id="main" class="flex-1 px-3 pb-28 pt-3">
+    <button type="button" class="mb-2 inline-flex min-h-11 items-center gap-1 font-semibold text-blue" data-go="home" data-back hidden><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#arrow-left"></use></svg>પાછા</button>
+    <div data-d="loading"><div class="spinner" role="status" aria-label="Loading"></div></div>
+    <div class="notice notice-bad" data-d="fatal" role="alert" hidden></div>
+
+    
+    <section data-view="home" hidden class="space-y-4">
+      <div class="notice notice-warn" data-d="from-cache" hidden>ઓફલાઈન — ન મોકલેલી એન્ટ્રી સહિત</div>
+      <div class="notice notice-bad" data-d="rejected" hidden><b>તપાસ જરૂરી</b> · <button type="button" class="underline" data-go="more"><span data-d="rejected-n"></span> ×</button></div>
+      <div class="notice notice-info" data-d="no-trip" hidden>હજી ટ્રિપ નથી. ઓફિસ આપશે.</div>
+      <div data-d="trip-home" hidden class="space-y-4">
+        <section class="rounded-2xl bg-white p-4 shadow-sm" aria-label="બાકી પાણી">
+          <div class="text-sm font-semibold text-muted">બાકી પાણી</div>
+          <div class="num mt-1 text-4xl font-extrabold text-navy" data-d="water"></div>
+          <svg class="mt-2 block h-3 w-full overflow-hidden rounded-full" viewBox="0 0 100 3" preserveAspectRatio="none" role="progressbar" aria-valuemin="0" aria-valuemax="100" data-d="water-bar">
+            <rect width="100" height="3" rx="1.5" class="fill-teal-50"></rect><rect width="0" height="3" rx="1.5" class="fill-teal" data-d="water-fill"></rect></svg>
+          <div class="mt-1 flex justify-between text-xs text-muted"><span data-d="water-pct"></span><span>પ્લાન્ટે આપેલું: <span data-d="issued"></span></span></div>
+          <div class="mt-1 text-xs text-warning" data-d="water-prov" hidden>* ન મોકલેલી એન્ટ્રી સહિત</div>
+        </section>
+        <section class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">ગ્રાહક રોકડ</div><div class="num mt-0.5 text-lg font-bold " data-d="s-customer_cash"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">ATM રોકડ</div><div class="num mt-0.5 text-lg font-bold " data-d="s-atm_cash"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">ઉધાર આપ્યું</div><div class="num mt-0.5 text-lg font-bold text-warning" data-d="s-credit_given"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">હાથમાં રોકડ</div><div class="num mt-0.5 text-lg font-bold text-navy" data-d="s-cash_in_hand"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">UPI / બેંક</div><div class="num mt-0.5 text-lg font-bold " data-d="s-digital"></div></div><div class="rounded-2xl bg-white p-3 shadow-sm"><div class="text-xs font-semibold text-muted">ડિલિવરી</div><div class="num mt-0.5 text-lg font-bold " data-d="s-deliveries_done"></div></div>
+        </section>
+        <div data-d="loads" class="space-y-3"></div>
+        <div class="notice notice-info" data-d="waiting-water" hidden><b>પ્લાન્ટ પાણી ભરે તેની રાહ જુઓ</b><br><span data-d="waiting-water-text"></span></div>
+        <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-act="start_trip" hidden><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>ટ્રિપ શરૂ કરો</button>
+        <section class="rounded-2xl border-2 border-blue/30 bg-blue-50 p-4" data-d="next" hidden>
+          <div class="text-xs font-bold uppercase tracking-wide text-blue">આગળનું સ્ટોપ</div>
+          <div class="mt-0.5 text-lg font-bold" data-d="next-name"></div>
+          <div class="text-sm text-muted" data-d="next-addr"></div>
+          <div class="mt-3 grid gap-2">
+            <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-d="next-deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ગ્રાહક ડિલિવરી</button>
+            <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-d="next-refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM પાણી ભરો</button>
+            <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-d="next-collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM વસૂલાત</button>
+            <a class="btn btn-secondary btn-lg" target="_blank" rel="noopener noreferrer" data-d="next-nav" hidden><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#navigation"></use></svg>રસ્તો</a>
+          </div>
+        </section>
+        <div data-d="home-actions" hidden><div class="grid gap-2">
+  <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-go="deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ગ્રાહક ડિલિવરી</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>ગ્રાહક વસૂલાત</button>
+  <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-go="atm_refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM પાણી ભરો</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="atm_collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM વસૂલાત</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="request"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>પાણી માંગો</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="issue"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg>સમસ્યા જણાવો</button>
+  <div class="grid grid-cols-2 gap-2">
+    <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="reconcile" data-kind="midday"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#scale"></use></svg>બપોરનો હિસાબ</button>
+    <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="reconcile" data-kind="end_of_day"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>દિવસ પૂરો</button>
+  </div>
+</div>
+</div>
+        <div class="notice notice-warn" data-d="awaiting" hidden><b>પ્લાન્ટની પુષ્ટિ બાકી</b><br><span data-d="awaiting-text"></span> <a data-d="recon-receipt" class="font-semibold underline" hidden>રસીદ</a></div>
+      </div>
+    </section>
+
+    <section data-view="add" hidden><div class="grid gap-2">
+  <button type="button" class="btn btn-primary btn-xl w-full justify-start" data-go="deliver"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ગ્રાહક ડિલિવરી</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>ગ્રાહક વસૂલાત</button>
+  <button type="button" class="btn btn-teal btn-xl w-full justify-start" data-go="atm_refill"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>ATM પાણી ભરો</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="atm_collect"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#banknote"></use></svg>ATM વસૂલાત</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="request"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#truck"></use></svg>પાણી માંગો</button>
+  <button type="button" class="btn btn-secondary btn-xl w-full justify-start" data-go="issue"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#alert-triangle"></use></svg>સમસ્યા જણાવો</button>
+  
+</div>
+</section>
+
+    
+    <section data-view="route" hidden class="space-y-3">
+      <h1 class="text-xl font-bold text-navy">રૂટ · <span data-d="route-name"></span></h1>
+      <div class="notice notice-info" data-d="route-instr" hidden></div>
+      <div class="notice notice-info" data-d="route-empty" hidden>હજી ટ્રિપ નથી. ઓફિસ આપશે.</div>
+      <ol class="space-y-2" data-d="stops"></ol>
+    </section>
+
+    
+<section data-view="deliver" hidden>
+<form data-dform="record_delivery" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ગ્રાહક ડિલિવરી</h1>
+  <input type="hidden" name="trip_stop_id">
+  <div class="field"><label class="label" for="dv-c">ગ્રાહક</label><select id="dv-c" name="customer_id" class="input" data-list="customers" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="cust-box" hidden><dl class="kv">
+    <div><dt>ભાવ</dt><dd data-o="rate"></dd></div><div><dt>અગાઉનું બાકી</dt><dd data-o="before"></dd></div><div><dt>બાકી પાણી</dt><dd data-o="water"></dd></div></dl></div>
+  <div class="field"><label class="label" for="dv-q">આપેલા લિટર (L)</label><input id="dv-q" name="qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <div class="rounded-xl bg-navy p-3 text-white"><div class="text-xs text-white/70">વેચાણ રકમ</div><div class="num text-2xl font-bold" data-o="sale">Rs. 0</div></div>
+  <div class="grid grid-cols-2 gap-2"><button type="button" class="btn btn-secondary btn-lg" data-fillpay="full">પૂરા ચૂકવ્યા</button><button type="button" class="btn btn-secondary btn-lg" data-fillpay="none">પૂરું ઉધાર</button></div>
+  <div class="field"><label class="label" for="dv-p">આ ડિલિવરીના ચૂકવ્યા (Rs.)</label><input id="dv-p" name="current_paid" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+  <div class="field" data-o="rec-box" hidden><label class="label" for="dv-r">જૂનું ઉધાર વસૂલ (Rs.)</label><input id="dv-r" name="previous_recovered" class="input num" inputmode="decimal" autocomplete="off"><p class="help">અગાઉનું બાકી: <span data-o="before2"></span></p></div>
+  <div data-o="pay-box" hidden class="space-y-4">
+    <fieldset><legend class="label">ચુકવણી રીત</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+    <label class="flex min-h-11 items-center gap-2 text-sm font-medium" data-o="split-box"><input type="checkbox" name="split" class="h-5 w-5">Part cash, part UPI</label>
+    <div class="field" data-o="upi-box" hidden><label class="label" for="dv-u">UPI part (Rs.)</label><input id="dv-u" name="upi_part" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field" data-o="ref-box" hidden><label class="label" for="dv-ref">ચુકવણી રેફરન્સ</label><input id="dv-ref" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  </div>
+  <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv">
+    <div><dt>વેચાણ રકમ</dt><dd data-o="sale2"></dd></div><div><dt>આ ડિલિવરીના ચૂકવ્યા</dt><dd data-o="paid"></dd></div>
+    <div><dt>નવું ઉધાર</dt><dd data-o="credit"></dd></div><div><dt>જૂનું ઉધાર વસૂલ</dt><dd data-o="rec"></dd></div>
+    <div><dt>કુલ વસૂલ</dt><dd class="text-lg text-navy" data-o="total"></dd></div><div><dt>નવું બાકી</dt><dd data-o="after"></dd></div>
+    <div><dt>બાકી પાણી</dt><dd data-o="water-after"></dd></div></dl></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="field"><label class="label" for="dv-n">નોંધ</label><input id="dv-n" name="notes" class="input" maxlength="300"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>પુષ્ટિ કરો · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="collect" hidden>
+<form data-dform="record_collection" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ગ્રાહક વસૂલાત</h1>
+  <div class="field"><label class="label" for="cl-c">ગ્રાહક</label><select id="cl-c" name="customer_id" class="input" data-list="owing" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 shadow-sm" data-o="cust-box" hidden><dl class="kv"><div><dt>અગાઉનું બાકી</dt><dd class="text-warning" data-o="before"></dd></div><div><dt>નવું બાકી</dt><dd data-o="after"></dd></div></dl></div>
+  <div class="field"><label class="label" for="cl-a">વસૂલ રકમ (Rs.)</label><input id="cl-a" name="amount" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <fieldset><legend class="label">ચુકવણી રીત</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+  <div class="field" data-o="ref-box" hidden><label class="label" for="cl-r">ચુકવણી રેફરન્સ</label><input id="cl-r" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>પુષ્ટિ કરો · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="atm_refill" hidden>
+<form data-dform="record_atm_refill" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ATM પાણી ભરો</h1>
+  <div class="field"><label class="label" for="ar-a">વોટર ATM</label><select id="ar-a" name="atm_id" class="input" data-list="atms" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="atm-box" hidden>
+  <div class="font-semibold" data-o="atm-title"></div>
+  <dl class="kv"><div><dt>Capacity</dt><dd data-o="atm-cap"></dd></div><div><dt>Last refill</dt><dd data-o="atm-refill"></dd></div>
+    <div><dt>Level after last refill</dt><dd data-o="atm-level"></dd></div><div><dt>Last collection</dt><dd data-o="atm-coll"></dd></div></dl>
+  <p class="mt-1 text-xs text-muted">વોટર ATM: water may have been dispensed since the last visit.</p>
+</div>
+
+  <div class="field"><label class="label" for="ar-q">આપેલા લિટર (L)</label><input id="ar-q" name="qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <div class="grid grid-cols-2 gap-3">
+    <div class="field"><label class="label" for="ar-b">પહેલાનું લેવલ (વૈકલ્પિક) (L)</label><input id="ar-b" name="level_before_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field"><label class="label" for="ar-f">પછીનું લેવલ (વૈકલ્પિક) (L)</label><input id="ar-f" name="level_after_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+  </div>
+  <div class="field" data-o="src-box" hidden><label class="label" for="ar-s">લેવલ કેવી રીતે જાણ્યું?</label><select id="ar-s" name="level_source" class="input"><option value="measured">Measured</option><option value="sensor">Sensor reported</option><option value="estimated">Estimated</option></select></div>
+  <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv"><div><dt>બાકી પાણી</dt><dd data-o="water"></dd></div><div><dt>→</dt><dd class="text-lg text-navy" data-o="water-after"></dd></div></dl></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>પુષ્ટિ કરો · <span data-o="btn-total">0 L</span></button></div>
+</form>
+</section>
+
+<section data-view="atm_collect" hidden>
+<form data-dform="record_atm_collection" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">ATM વસૂલાત</h1>
+  <div class="field"><label class="label" for="ac-a">વોટર ATM</label><select id="ac-a" name="atm_id" class="input" data-list="atms" required><option value="">—</option></select></div>
+  <div class="rounded-xl bg-white p-3 text-sm shadow-sm" data-o="atm-box" hidden>
+  <div class="font-semibold" data-o="atm-title"></div>
+  <dl class="kv"><div><dt>Capacity</dt><dd data-o="atm-cap"></dd></div><div><dt>Last refill</dt><dd data-o="atm-refill"></dd></div>
+    <div><dt>Level after last refill</dt><dd data-o="atm-level"></dd></div><div><dt>Last collection</dt><dd data-o="atm-coll"></dd></div></dl>
+  <p class="mt-1 text-xs text-muted">વોટર ATM: water may have been dispensed since the last visit.</p>
+</div>
+
+  <div class="field"><label class="label" for="ac-m">વસૂલ રકમ (Rs.)</label><input id="ac-m" name="amount" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+  <fieldset><legend class="label">ચુકવણી રીત</legend><div class="grid grid-cols-3 gap-2" data-methods="method"></div></fieldset>
+  <div class="field" data-o="ref-box" hidden><label class="label" for="ac-r">ચુકવણી રેફરન્સ</label><input id="ac-r" name="reference" class="input" maxlength="60" autocomplete="off"></div>
+  <div class="field"><label class="label" for="ac-c">મીટર રીડિંગ (વૈકલ્પિક)</label><input id="ac-c" name="counter_reading" class="input" inputmode="numeric" maxlength="40" autocomplete="off"></div>
+  <div class="field"><label class="label" for="ac-n">નોંધ</label><input id="ac-n" name="remarks" class="input" maxlength="300"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>પુષ્ટિ કરો · <span data-o="btn-total">Rs. 0</span></button></div>
+</form>
+</section>
+
+<section data-view="request" hidden>
+<form data-dform="request_water" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">પાણી માંગો</h1>
+  <div data-o="open-requests" class="space-y-2"></div>
+  <div class="field"><label class="label" for="rq-q">જરૂરી લિટર (L)</label><input id="rq-q" name="qty_l" class="input input-big num" inputmode="numeric" autocomplete="off" required></div>
+  <div class="field"><label class="label" for="rq-n">નોંધ</label><input id="rq-n" name="note" class="input" maxlength="300"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>સબમિટ કરો</button></div>
+</form>
+</section>
+
+<section data-view="issue" hidden>
+<form data-dform="report_issue" class="space-y-4" novalidate>
+  <h1 class="text-xl font-bold text-navy">સમસ્યા જણાવો</h1>
+  <div class="field"><label class="label" for="is-t">સમસ્યાનો પ્રકાર</label><select id="is-t" name="issue_type" class="input">
+    <option value="leakage">Leakage</option><option value="breakdown">Vehicle breakdown</option><option value="customer_absent">Customer not available</option>
+    <option value="road_blocked">Road blocked</option><option value="atm_fault">ATM fault</option><option value="other">Other</option></select></div>
+  <div class="field"><label class="label" for="is-d">વર્ણન</label><textarea id="is-d" name="description" class="input" rows="3" maxlength="500" required></textarea></div>
+  <div class="field" data-o="lost-box"><label class="label" for="is-q">ગુમાવેલ લિટર (જો હોય) (L)</label><input id="is-q" name="qty_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+  <div data-o="errors" class="space-y-2" role="alert"></div>
+  <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>સબમિટ કરો</button></div>
+</form>
+</section>
+
+    <section data-view="reconcile" hidden class="space-y-4">
+  <h1 class="text-xl font-bold text-navy">હિસાબ</h1>
+  <div class="notice notice-info" data-r="blocked" hidden></div>
+  <div data-r="loading" hidden><div class="spinner" role="status" aria-label="Loading"></div></div>
+  <form data-dform="submit_reconciliation" class="space-y-4" novalidate hidden>
+    <div class="grid grid-cols-2 gap-2" role="radiogroup" aria-label="હિસાબ">
+      <label class="choice"><input type="radio" name="kind" value="midday" class="sr-only" checked><span>બપોરનો હિસાબ</span></label>
+      <label class="choice"><input type="radio" name="kind" value="end_of_day" class="sr-only"><span>દિવસ પૂરો</span></label>
+    </div>
+    <section class="rounded-xl bg-white p-3 shadow-sm">
+      <h2 class="mb-1 flex items-center gap-2 font-bold text-teal"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#droplets"></use></svg>Water</h2>
+      <dl class="kv"><div><dt>Opening</dt><dd data-r="w-opening"></dd></div><div><dt>પ્લાન્ટે આપેલું</dt><dd data-r="w-issued"></dd></div><div><dt>Additional</dt><dd data-r="w-additional"></dd></div>
+        <div><dt>Customers</dt><dd data-r="w-customers"></dd></div><div><dt>ATMs</dt><dd data-r="w-atms"></dd></div><div><dt>Returned earlier</dt><dd data-r="w-returned"></dd></div>
+        <div><dt>Leakage / loss</dt><dd data-r="w-loss"></dd></div><div><dt>અપેક્ષિત પાણી</dt><dd class="text-lg text-navy" data-r="w-expected"></dd></div></dl>
+    </section>
+    <section class="rounded-xl bg-white p-3 shadow-sm">
+      <h2 class="mb-1 flex items-center gap-2 font-bold text-success"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#wallet"></use></svg>Cash</h2>
+      <dl class="kv"><div><dt>Opening</dt><dd data-r="c-opening"></dd></div><div><dt>ગ્રાહક રોકડ</dt><dd data-r="c-customer"></dd></div><div><dt>જૂનું ઉધાર વસૂલ</dt><dd data-r="c-recovered"></dd></div>
+        <div><dt>ATM રોકડ</dt><dd data-r="c-atm"></dd></div><div><dt>Handed over earlier</dt><dd data-r="c-handed"></dd></div><div><dt>Approved expenses</dt><dd data-r="c-expenses"></dd></div>
+        <div><dt>અપેક્ષિત રોકડ</dt><dd class="text-lg text-navy" data-r="c-expected"></dd></div></dl>
+      <div class="mt-2 border-t border-line pt-2 text-sm text-muted" data-r="c-info"></div>
+    </section>
+    <div class="field"><label class="label" for="rc-w">માપેલું પાણી (L)</label><input id="rc-w" name="measured_water_l" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+    <label class="flex min-h-11 items-center gap-2 text-sm font-medium"><input type="checkbox" name="unmeasured" class="h-5 w-5">માપી ન શક્યા (UNMEASURED)</label>
+    <div class="notice" data-r="w-diff" hidden></div>
+    <div class="field"><label class="label" for="rc-c">ગણેલી રોકડ (Rs.)</label><input id="rc-c" name="counted_cash" class="input input-big num" inputmode="decimal" autocomplete="off"></div>
+    <div class="notice" data-r="c-diff" hidden></div>
+    <div class="field"><label class="label" for="rc-rw">પ્લાન્ટને પાછું પાણી (L)</label><input id="rc-rw" name="return_water_l" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="field"><label class="label" for="rc-h">સોંપવાની રોકડ (Rs.)</label><input id="rc-h" name="handover_cash" class="input num" inputmode="decimal" autocomplete="off"></div>
+    <div class="grid gap-3" data-r="plant-box" hidden>
+      <div class="field"><label class="label" for="rc-p">લેનાર પ્લાન્ટ</label><select id="rc-p" name="plant_id" class="input" data-list="plants"></select></div>
+      <div class="field" data-r="storage-box" hidden><label class="label" for="rc-s">સ્ટોરેજ ટાંકી</label><select id="rc-s" name="storage_id" class="input"></select></div>
+    </div>
+    <div class="rounded-xl bg-white p-3 shadow-sm"><dl class="kv"><div><dt>વાહનમાં રહેશે</dt><dd class="text-lg text-navy" data-r="carry"></dd></div></dl></div>
+    <div class="field" data-r="reason-box" hidden><label class="label" for="rc-x">કારણ</label><textarea id="rc-x" name="reason" class="input" rows="3" maxlength="500"></textarea></div>
+    <div class="notice notice-warn" data-r="pending-stops" hidden></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div>
+    <div class="sticky bottom-20 z-10 pt-2"><button class="btn btn-success btn-xl w-full shadow-lg"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#check-circle-2"></use></svg>સબમિટ કરો</button></div>
+  </form>
+</section>
+
+    <section data-view="more" hidden class="space-y-5">
+  <section class="rounded-2xl bg-white p-4 shadow-sm">
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#upload-cloud"></use></svg>મોકલવાની સ્થિતિ</h2>
+    <p class="text-sm text-success" data-m="synced">બધું મોકલાયું</p>
+    <ul class="space-y-2" data-m="queue"></ul>
+    <p class="mt-2 text-sm text-error" data-m="sync-error" hidden></p>
+    <button type="button" class="btn btn-secondary mt-3" data-act="sync"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#refresh-cw"></use></svg>હમણાં મોકલો</button>
+  </section>
+  <section class="space-y-3 rounded-2xl bg-white p-4 shadow-sm" data-m="expense" hidden>
+    <h2 class="flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#fuel"></use></svg>વાહન ખર્ચ (ઇંધણ વગેરે)</h2>
+    <form data-dform="record_expense" class="space-y-3" novalidate>
+      <div class="field"><label class="label" for="ex-c">પ્રકાર</label><select id="ex-c" name="category_id" class="input" data-list="expense_categories"></select></div>
+      <div class="field"><label class="label" for="ex-a">રકમ (Rs.)</label><input id="ex-a" name="amount" class="input num" inputmode="decimal" autocomplete="off" required></div>
+      <div class="field"><label class="label" for="ex-d">વર્ણન</label><input id="ex-d" name="description" class="input" maxlength="300"></div>
+      <div data-o="errors" class="space-y-2" role="alert"></div>
+      <button class="btn btn-primary">સેવ કરો</button>
+    </form>
+  </section>
+  <section class="rounded-2xl bg-white p-4 shadow-sm" data-m="corrections" hidden>
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#undo-2"></use></svg>સુધારો માંગો</h2>
+    <ul class="divide-y divide-line" data-m="deliveries"></ul>
+  </section>
+  <section class="rounded-2xl bg-white p-4 shadow-sm">
+    <h2 class="mb-2 flex items-center gap-2 font-bold"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#languages"></use></svg>ભાષા</h2>
+    <form method="post" action="/account" class="grid grid-cols-3 gap-2"><input type="hidden" name="csrfmiddlewaretoken" value=""><input type="hidden" name="action" value="language"><input type="hidden" name="back" value="/driver">
+      <button name="language" value="gu" class="btn btn-primary">ગુજરાતી</button><button name="language" value="hi" class="btn btn-secondary">हिंदी</button><button name="language" value="en" class="btn btn-secondary">English</button>
+    </form>
+    <p class="mt-3 flex items-start gap-2 text-xs text-muted"><svg class="h-4 w-4 shrink-0" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map-pin"></use></svg>લોકેશન ફક્ત કામ દરમિયાન એન્ટ્રી સાથે નોંધાય છે.</p>
+  </section>
+  <section class="grid gap-2">
+    <a class="btn btn-secondary btn-lg" href="/ashapura-mis-demo/driver2/p/driver/account/"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#clipboard-list"></use></svg>Password</a>
+    <form method="post" action="/logout" data-d="logout"><input type="hidden" name="csrfmiddlewaretoken" value=""><button class="btn btn-danger btn-lg w-full"><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#log-out"></use></svg>સાઇન આઉટ</button></form>
+  </section>
+</section>
+
+  </main>
+
+  <nav class="fixed inset-x-0 bottom-0 z-20 mx-auto grid max-w-xl grid-cols-5 border-t border-line bg-white pb-[env(safe-area-inset-bottom)]" aria-label="Driver">
+    <button type="button" data-go="home" data-tabbtn="home" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#home"></use></svg>હોમ</button><button type="button" data-go="route" data-tabbtn="route" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#map-pin"></use></svg>રૂટ</button><button type="button" data-go="add" data-tabbtn="add" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#plus-circle"></use></svg>એન્ટ્રી</button><button type="button" data-go="reconcile" data-tabbtn="reconcile" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#scale"></use></svg>હિસાબ</button><button type="button" data-go="more" data-tabbtn="more" class="flex min-h-16 flex-col items-center justify-center gap-0.5 text-[12px] font-semibold text-muted"><svg class="h-6 w-6" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#list-checks"></use></svg>વધુ</button>
+  </nav>
+</div>
+<dialog id="dlg-dispute" class="dlg"><form data-dform="respond_load" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">ફરક જણાવો</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="રદ કરો" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b space-y-3"><input type="hidden" name="load_id">
+    <div class="field"><label class="label" for="dp-q">ખરેખર મળેલા લિટર (L)</label><input id="dp-q" name="reported_qty_l" class="input input-big num" inputmode="decimal" autocomplete="off" required></div>
+    <div class="field"><label class="label" for="dp-n">કારણ</label><textarea id="dp-n" name="note" class="input" rows="3" maxlength="500" required></textarea></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">સબમિટ કરો</button></div>
+</form></dialog>
+<dialog id="dlg-skip" class="dlg"><form data-dform="skip_stop" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">સ્ટોપ છોડો: <span data-o="stop-name"></span></h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="રદ કરો" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b"><input type="hidden" name="trip_stop_id">
+    <div class="field"><label class="label" for="sk-r">કારણ</label><select id="sk-r" name="reason" class="input">
+      <option value="customer_absent">Customer not available</option><option value="customer_refused">Customer did not need water</option>
+      <option value="road_blocked">Road blocked</option><option value="no_water_left">No water left</option><option value="time_over">Ran out of time</option></select></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">પુષ્ટિ કરો</button></div>
+</form></dialog>
+<dialog id="dlg-corr" class="dlg"><form data-dform="request_correction" class="contents" novalidate>
+  <div class="dlg-h"><h2 class="dlg-t">સુધારો માંગો</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="રદ કરો" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b space-y-3"><input type="hidden" name="delivery_id"><p class="text-sm" data-o="corr-what"></p>
+    <div class="field"><label class="label" for="co-q">સાચા લિટર (L)</label><input id="co-q" name="new_qty_l" class="input num" inputmode="decimal" autocomplete="off" required></div>
+    <div class="field"><label class="label" for="co-r">કારણ</label><textarea id="co-r" name="reason" class="input" rows="3" maxlength="500" required></textarea></div>
+    <div data-o="errors" class="space-y-2" role="alert"></div></div>
+  <div class="dlg-f"><button class="btn btn-primary">સબમિટ કરો</button></div>
+</form></dialog>
+<dialog id="dlg-recon" class="dlg">
+  <div class="dlg-h"><h2 class="dlg-t">પુષ્ટિ કરો</h2><button type="button" class="rounded-lg p-2 hover:bg-bg" aria-label="રદ કરો" data-close><svg class="h-5 w-5" aria-hidden="true" focusable="false"><use href="/ashapura-mis-demo/static/icons/sprite.svg#x"></use></svg></button></div>
+  <div class="dlg-b"><dl class="kv"><div><dt>માપેલું પાણી</dt><dd data-o="cf-water"></dd></div><div><dt>ગણેલી રોકડ</dt><dd data-o="cf-cash"></dd></div>
+    <div><dt>પ્લાન્ટને પાછું પાણી</dt><dd data-o="cf-ret"></dd></div><div><dt>સોંપવાની રોકડ</dt><dd data-o="cf-hand"></dd></div>
+    <div><dt>વાહનમાં રહેશે</dt><dd class="text-lg text-navy" data-o="cf-carry"></dd></div></dl>
+    <div class="notice notice-bad mt-3" data-o="cf-error" role="alert" hidden></div></div>
+  <div class="dlg-f"><button type="button" class="btn btn-secondary" data-close>રદ કરો</button><button type="button" class="btn btn-success" data-act="recon-confirm">પુષ્ટિ કરો</button></div>
+</dialog>
+
+
+<div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-3 md:bottom-6" aria-live="polite"></div>
+
+</body>
+</html>
